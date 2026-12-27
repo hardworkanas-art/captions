@@ -1,0 +1,9353 @@
+[
+ {
+  "schema": "capkit-style/1",
+  "name": "Stack Lime",
+  "description": "White bold lines with one big italic serif word in glowing lime.",
+  "preview": {
+   "text": "never ever do it",
+   "keyWords": [
+    1
+   ]
+  },
+  "roles": {
+   "base": {
+    "font": "Poppins-Bold",
+    "fallback": "Arial-BoldMT",
+    "size": 6.4,
+    "color": "#FFFFFF",
+    "case": "lower",
+    "tracking": -30,
+    "shadow": {
+     "color": "#000000",
+     "opacity": 45,
+     "dist": 0.05,
+     "blur": 0.18
+    }
+   },
+   "key": {
+    "font": "InstrumentSerif-Italic",
+    "fallback": "Georgia-Italic",
+    "size": 11.5,
+    "color": "#C8FF00",
+    "case": "lower",
+    "tracking": -10,
+    "glow": {
+     "color": "#C8FF00",
+     "intensity": 70,
+     "radius": 0.35
+    }
+   }
+  },
+  "roleLabels": {
+   "base": "Normal",
+   "key": "Keyword"
+  },
+  "keys": {
+   "count": 1
+  },
+  "layout": {
+   "arrange": "stack",
+   "width": 0.88,
+   "lineGap": -0.02,
+   "overlap": 0.12
+  },
+  "anim": {
+   "in": {
+    "type": "rise"
+   },
+   "out": {
+    "type": "fade",
+    "dur": 0.1
+   }
+  },
+  "grouping": {
+   "words": 4
+  },
+  "options": [
+   {
+    "id": "glow",
+    "label": "Glow",
+    "default": true,
+    "off": [
+     "fx:key.glow"
+    ]
+   }
+  ],
+  "modes": {
+   "1": {
+    "roles": {
+     "key": {
+      "size": 15
+     }
+    }
+   }
+  },
+  "stacks": [
+   {
+    "label": "Small over BIG",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Small · BIG · small",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "BIG over small",
+    "lines": [
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Small · two BIG · small",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      2,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "min": 4
+   },
+   {
+    "label": "Staggered",
+    "lines": [
+     [
+      "s",
+      "*",
+      "l"
+     ],
+     [
+      "b",
+      1,
+      "r"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Big · small · big",
+    "lines": [
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Pair · BIG · pair",
+    "lines": [
+     [
+      "s",
+      2,
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "min": 4
+   },
+   {
+    "label": "All big",
+    "lines": [
+     [
+      "b",
+      "*",
+      null
+     ]
+    ],
+    "min": 1
+   },
+   {
+    "label": "Hero + lead & tail",
+    "arrange": "split",
+    "hero": "mid",
+    "lead": "above-left",
+    "tail": "below",
+    "min": 3
+   },
+   {
+    "label": "Left-aligned",
+    "lines": [
+     [
+      "base",
+      "*",
+      "l"
+     ],
+     [
+      "key",
+      1,
+      "l"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Right-aligned",
+    "lines": [
+     [
+      "base",
+      "*",
+      "r"
+     ],
+     [
+      "key",
+      1,
+      "r"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Big pair · small",
+    "lines": [
+     [
+      "key",
+      2
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Big · two small lines",
+    "lines": [
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      1
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Three tiers",
+    "lines": [
+     [
+      "base",
+      1,
+      "l"
+     ],
+     [
+      "m",
+      1
+     ],
+     [
+      "key",
+      1,
+      "r"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Small · big · small · big",
+    "lines": [
+     [
+      "base",
+      1
+     ],
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      1
+     ],
+     [
+      "key",
+      "*"
+     ]
+    ],
+    "min": 4
+   },
+   {
+    "label": "Right hero, left tail",
+    "lines": [
+     [
+      "key",
+      1,
+      "r"
+     ],
+     [
+      "base",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Hero inline",
+    "lines": [],
+    "min": 3,
+    "arrange": "split",
+    "hero": "mid",
+    "lead": "inline",
+    "tail": "inline"
+   },
+   {
+    "label": "Hero, lead left · tail below",
+    "lines": [],
+    "min": 3,
+    "arrange": "split",
+    "hero": "mid",
+    "lead": "above-left",
+    "tail": "below"
+   },
+   {
+    "label": "Two rows, key row 2",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "key",
+      "*"
+     ]
+    ],
+    "min": 4,
+    "layout": {
+     "overlap": 0.02
+    }
+   },
+   {
+    "label": "Staircase down",
+    "lines": [
+     [
+      "base",
+      1,
+      "l"
+     ],
+     [
+      "m",
+      1,
+      "l"
+     ],
+     [
+      "key",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 3
+   }
+  ]
+ },
+ {
+  "schema": "capkit-style/1",
+  "name": "Label Box",
+  "look": "labelbox",
+  "description": "Condensed caps on a white label, one word in red.",
+  "preview": {
+   "text": "which produces inflation",
+   "keyWords": [
+    2
+   ]
+  },
+  "roles": {
+   "base": {
+    "font": "BebasNeue-Regular",
+    "fallback": "Impact",
+    "size": 7.8,
+    "color": "#111111",
+    "case": "upper",
+    "tracking": 10
+   },
+   "key": {
+    "font": "BebasNeue-Regular",
+    "fallback": "Impact",
+    "size": 7.8,
+    "color": "#E10600",
+    "case": "upper",
+    "tracking": 10
+   }
+  },
+  "roleLabels": {
+   "base": "Normal",
+   "key": "Keyword"
+  },
+  "keys": {
+   "count": 1
+  },
+  "layout": {
+   "arrange": "row",
+   "width": 0.86,
+   "gap": 0.2,
+   "lineGap": 0.32,
+   "wrap": 3
+  },
+  "shapes": [
+   {
+    "id": "label",
+    "type": "rect",
+    "target": "all",
+    "color": "#FFFFFF",
+    "padX": 0.3,
+    "padY": 0.24
+   }
+  ],
+  "anim": {
+   "in": {
+    "type": "pop",
+    "from": {
+     "scale": 100
+    }
+   },
+   "out": {
+    "type": "fade",
+    "dur": 0.14
+   }
+  },
+  "grouping": {
+   "words": 3
+  },
+  "options": [
+   {
+    "id": "box",
+    "label": "White label",
+    "default": true,
+    "off": [
+     "shape:label"
+    ]
+   }
+  ],
+  "stacks": [
+   {
+    "label": "One label",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "arrange": "row",
+    "min": 3
+   },
+   {
+    "label": "One line · key last",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ]
+    ],
+    "arrange": "row",
+    "min": 2
+   },
+   {
+    "label": "Two rows",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "arrange": "row",
+    "wrap": "half",
+    "min": 3
+   },
+   {
+    "label": "Key under",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Key above",
+    "lines": [
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Offset labels",
+    "lines": [
+     [
+      "s",
+      "*",
+      "l"
+     ],
+     [
+      "b",
+      1,
+      "r"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Zig-zag",
+    "lines": [
+     [
+      "s",
+      "*",
+      "l"
+     ],
+     [
+      "b",
+      1,
+      "r"
+     ],
+     [
+      "s",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Staircase",
+    "lines": [
+     [
+      "s",
+      1,
+      "l"
+     ],
+     [
+      "m",
+      1,
+      "l"
+     ],
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      "r"
+     ]
+    ],
+    "min": 4
+   },
+   {
+    "label": "Left-aligned",
+    "lines": [
+     [
+      "base",
+      "*",
+      "l"
+     ],
+     [
+      "key",
+      1,
+      "l"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Right-aligned",
+    "lines": [
+     [
+      "base",
+      "*",
+      "r"
+     ],
+     [
+      "key",
+      1,
+      "r"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Big pair · small",
+    "lines": [
+     [
+      "key",
+      2
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Big · two small lines",
+    "lines": [
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      1
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Three tiers",
+    "lines": [
+     [
+      "base",
+      1,
+      "l"
+     ],
+     [
+      "m",
+      1
+     ],
+     [
+      "key",
+      1,
+      "r"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Small · big · small · big",
+    "lines": [
+     [
+      "base",
+      1
+     ],
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      1
+     ],
+     [
+      "key",
+      "*"
+     ]
+    ],
+    "min": 4
+   },
+   {
+    "label": "Right hero, left tail",
+    "lines": [
+     [
+      "key",
+      1,
+      "r"
+     ],
+     [
+      "base",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Hero inline",
+    "lines": [],
+    "min": 3,
+    "arrange": "split",
+    "hero": "mid",
+    "lead": "inline",
+    "tail": "inline"
+   },
+   {
+    "label": "Hero, lead left · tail below",
+    "lines": [],
+    "min": 3,
+    "arrange": "split",
+    "hero": "mid",
+    "lead": "above-left",
+    "tail": "below"
+   },
+   {
+    "label": "Two rows, key row 2",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "key",
+      "*"
+     ]
+    ],
+    "min": 4,
+    "layout": {
+     "overlap": 0.02
+    }
+   },
+   {
+    "label": "Staircase down",
+    "lines": [
+     [
+      "base",
+      1,
+      "l"
+     ],
+     [
+      "m",
+      1,
+      "l"
+     ],
+     [
+      "key",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 3
+   }
+  ]
+ },
+ {
+  "schema": "capkit-style/1",
+  "name": "Script Accent",
+  "look": "scriptacc",
+  "description": "Small light lowercase words with one big handwritten script word in yellow.",
+  "preview": {
+   "text": "make every second count",
+   "keyWords": [
+    2
+   ]
+  },
+  "roles": {
+   "base": {
+    "font": "Poppins-Light",
+    "fallback": "ArialMT",
+    "size": 4.6,
+    "color": "#FFFFFF",
+    "case": "lower",
+    "tracking": 0,
+    "shadow": {
+     "color": "#000000",
+     "opacity": 55,
+     "dist": 0.06,
+     "blur": 0.2
+    }
+   },
+   "key": {
+    "font": "Sacramento-Regular",
+    "fallback": "Georgia-Italic",
+    "size": 11.5,
+    "color": "#FFE000",
+    "case": "capitalize",
+    "tracking": 0,
+    "rot": -6,
+    "dy": 0.065,
+    "shadow": {
+     "color": "#000000",
+     "opacity": 55,
+     "dist": 0.026,
+     "blur": 0.08
+    },
+    "anim": {
+     "type": "pop",
+     "from": {
+      "scale": 120
+     }
+    }
+   }
+  },
+  "roleLabels": {
+   "base": "Normal",
+   "key": "Keyword"
+  },
+  "keys": {
+   "count": 1
+  },
+  "layout": {
+   "arrange": "row",
+   "width": 0.9,
+   "gap": 0.13,
+   "lineGap": 0.12
+  },
+  "anim": {
+   "in": {
+    "type": "pop",
+    "from": {
+     "scale": 92
+    }
+   },
+   "out": {
+    "type": "fade",
+    "dur": 0.14
+   }
+  },
+  "grouping": {
+   "words": 4
+  },
+  "stacks": [
+   {
+    "label": "Script under",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Script over",
+    "lines": [
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Small · BIG · small",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Left · BIG · right",
+    "lines": [
+     [
+      "s",
+      "*",
+      "l"
+     ],
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      "r"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "One line",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "arrange": "row",
+    "min": 3
+   },
+   {
+    "label": "One line · key last",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ]
+    ],
+    "arrange": "row",
+    "min": 2
+   },
+   {
+    "label": "Staggered",
+    "lines": [
+     [
+      "s",
+      "*",
+      "l"
+     ],
+     [
+      "b",
+      1,
+      "r"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Zig-zag",
+    "lines": [
+     [
+      "s",
+      "*",
+      "l"
+     ],
+     [
+      "b",
+      1,
+      "r"
+     ],
+     [
+      "s",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Script only",
+    "lines": [
+     [
+      "b",
+      "*",
+      null
+     ]
+    ],
+    "min": 1
+   },
+   {
+    "label": "Left-aligned",
+    "lines": [
+     [
+      "base",
+      "*",
+      "l"
+     ],
+     [
+      "key",
+      1,
+      "l"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Right-aligned",
+    "lines": [
+     [
+      "base",
+      "*",
+      "r"
+     ],
+     [
+      "key",
+      1,
+      "r"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Big pair · small",
+    "lines": [
+     [
+      "key",
+      2
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Big · two small lines",
+    "lines": [
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      1
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Three tiers",
+    "lines": [
+     [
+      "base",
+      1,
+      "l"
+     ],
+     [
+      "m",
+      1
+     ],
+     [
+      "key",
+      1,
+      "r"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Small · big · small · big",
+    "lines": [
+     [
+      "base",
+      1
+     ],
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      1
+     ],
+     [
+      "key",
+      "*"
+     ]
+    ],
+    "min": 4
+   },
+   {
+    "label": "Right hero, left tail",
+    "lines": [
+     [
+      "key",
+      1,
+      "r"
+     ],
+     [
+      "base",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Hero inline",
+    "lines": [],
+    "min": 3,
+    "arrange": "split",
+    "hero": "mid",
+    "lead": "inline",
+    "tail": "inline"
+   },
+   {
+    "label": "Hero, lead left · tail below",
+    "lines": [],
+    "min": 3,
+    "arrange": "split",
+    "hero": "mid",
+    "lead": "above-left",
+    "tail": "below"
+   },
+   {
+    "label": "Two rows, key row 2",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "key",
+      "*"
+     ]
+    ],
+    "min": 4,
+    "layout": {
+     "overlap": 0.02
+    }
+   },
+   {
+    "label": "Staircase down",
+    "lines": [
+     [
+      "base",
+      1,
+      "l"
+     ],
+     [
+      "m",
+      1,
+      "l"
+     ],
+     [
+      "key",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 3
+   }
+  ]
+ },
+ {
+  "schema": "capkit-style/1",
+  "name": "Glow Emphasis",
+  "look": "glowemph",
+  "description": "Small white lowercase lines stacked around one big glowing red key word.",
+  "preview": {
+   "text": "this is where it gets scary",
+   "keyWords": [
+    4
+   ]
+  },
+  "roles": {
+   "base": {
+    "font": "Poppins-SemiBold",
+    "fallback": "Arial-BoldMT",
+    "size": 5.2,
+    "color": "#FFFFFF",
+    "case": "lower",
+    "tracking": -40,
+    "shadow": {
+     "color": "#000000",
+     "opacity": 45,
+     "dist": 0.054,
+     "blur": 0.18
+    }
+   },
+   "key": {
+    "font": "Poppins-SemiBold",
+    "fallback": "Arial-BoldMT",
+    "size": 11.2,
+    "color": "#FF1A2E",
+    "case": "lower",
+    "tracking": -40,
+    "glow": {
+     "color": "#FF1A2E",
+     "intensity": 77,
+     "radius": 0.33
+    },
+    "anim": {
+     "type": "punch"
+    }
+   }
+  },
+  "roleLabels": {
+   "base": "Normal",
+   "key": "Keyword"
+  },
+  "keys": {
+   "count": 1
+  },
+  "layout": {
+   "arrange": "stack",
+   "width": 0.9,
+   "lineGap": 0.14,
+   "overlap": 0.12
+  },
+  "anim": {
+   "in": {
+    "type": "pop",
+    "from": {
+     "scale": 94
+    }
+   },
+   "out": {
+    "type": "fade",
+    "dur": 0.14
+   }
+  },
+  "grouping": {
+   "words": 5
+  },
+  "options": [
+   {
+    "id": "glow",
+    "label": "Glow",
+    "default": true,
+    "off": [
+     "fx:key.glow"
+    ]
+   }
+  ],
+  "modes": {
+   "7": {
+    "keys": {
+     "count": 2
+    }
+   }
+  },
+  "stacks": [
+   {
+    "label": "Small over BIG",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Small · BIG · small",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Big · small · big",
+    "lines": [
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Two small, one BIG",
+    "lines": [
+     [
+      "s",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Small · two BIG · small",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      2,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "min": 4
+   },
+   {
+    "label": "Staggered",
+    "lines": [
+     [
+      "s",
+      "*",
+      "l"
+     ],
+     [
+      "b",
+      1,
+      "r"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Left · BIG · right",
+    "lines": [
+     [
+      "s",
+      "*",
+      "l"
+     ],
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      "r"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Pair · BIG · pair",
+    "lines": [
+     [
+      "s",
+      2,
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "min": 4
+   },
+   {
+    "label": "All big",
+    "lines": [
+     [
+      "b",
+      "*",
+      null
+     ]
+    ],
+    "min": 1
+   },
+   {
+    "label": "Left-aligned",
+    "lines": [
+     [
+      "base",
+      "*",
+      "l"
+     ],
+     [
+      "key",
+      1,
+      "l"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Right-aligned",
+    "lines": [
+     [
+      "base",
+      "*",
+      "r"
+     ],
+     [
+      "key",
+      1,
+      "r"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Big pair · small",
+    "lines": [
+     [
+      "key",
+      2
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Big · two small lines",
+    "lines": [
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      1
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Three tiers",
+    "lines": [
+     [
+      "base",
+      1,
+      "l"
+     ],
+     [
+      "m",
+      1
+     ],
+     [
+      "key",
+      1,
+      "r"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Small · big · small · big",
+    "lines": [
+     [
+      "base",
+      1
+     ],
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      1
+     ],
+     [
+      "key",
+      "*"
+     ]
+    ],
+    "min": 4
+   },
+   {
+    "label": "Right hero, left tail",
+    "lines": [
+     [
+      "key",
+      1,
+      "r"
+     ],
+     [
+      "base",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Hero inline",
+    "lines": [],
+    "min": 3,
+    "arrange": "split",
+    "hero": "mid",
+    "lead": "inline",
+    "tail": "inline"
+   },
+   {
+    "label": "Hero, lead left · tail below",
+    "lines": [],
+    "min": 3,
+    "arrange": "split",
+    "hero": "mid",
+    "lead": "above-left",
+    "tail": "below"
+   },
+   {
+    "label": "Two rows, key row 2",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "key",
+      "*"
+     ]
+    ],
+    "min": 4,
+    "layout": {
+     "overlap": 0.02
+    }
+   },
+   {
+    "label": "Staircase down",
+    "lines": [
+     [
+      "base",
+      1,
+      "l"
+     ],
+     [
+      "m",
+      1,
+      "l"
+     ],
+     [
+      "key",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 3
+   }
+  ]
+ },
+ {
+  "schema": "capkit-style/1",
+  "name": "Poster Stack",
+  "look": "poster",
+  "description": "Gradient hero word, tape label on the lead-in, circled tail and a brush underline.",
+  "preview": {
+   "text": "add captions to get more watch time",
+   "keyWords": [
+    6
+   ]
+  },
+  "roles": {
+   "base": {
+    "font": "BebasNeue-Regular",
+    "fallback": "Impact",
+    "size": 4.3,
+    "color": "#FFFFFF",
+    "case": "upper",
+    "tracking": 20
+   },
+   "key": {
+    "font": "Anton-Regular",
+    "fallback": "Impact",
+    "size": 12.4,
+    "color": "#FFD21F",
+    "case": "upper",
+    "gradient": [
+     "#FFD21F",
+     "#FF730A"
+    ],
+    "glow": {
+     "color": "#FF991A",
+     "intensity": 73,
+     "radius": 0.26
+    },
+    "anim": {
+     "type": "pop",
+     "from": {
+      "scale": 100
+     }
+    }
+   },
+   "alt": {
+    "font": "BebasNeue-Regular",
+    "fallback": "Impact",
+    "size": 4.3,
+    "color": "#111111",
+    "case": "upper",
+    "tracking": 20
+   }
+  },
+  "roleLabels": {
+   "base": "Normal (tail)",
+   "key": "Hero word",
+   "alt": "Lead-in"
+  },
+  "keys": {
+   "count": 1
+  },
+  "layout": {
+   "arrange": "split",
+   "width": 0.9,
+   "lineGap": 0.42,
+   "lead": "above",
+   "tail": "below",
+   "leadRole": "alt",
+   "tailRole": "base",
+   "overlap": 0
+  },
+  "shapes": [
+   {
+    "id": "tape",
+    "type": "rect",
+    "target": "lead",
+    "color": "#FFD21F",
+    "padX": 0.42,
+    "padY": 0.2,
+    "rot": -3
+   },
+   {
+    "id": "brush",
+    "type": "line",
+    "target": "hero",
+    "color": "#FF4FD8",
+    "w": 0.036,
+    "offset": 0.15,
+    "len": 0.85,
+    "rot": -2,
+    "draw": 0.28
+   },
+   {
+    "id": "ring",
+    "type": "ring",
+    "target": "tail",
+    "color": "#FF4FD8",
+    "w": 0.083,
+    "padX": 0.6,
+    "padY": 0.42,
+    "rot": -5,
+    "draw": 0.34
+   }
+  ],
+  "anim": {
+   "in": {
+    "type": "pop",
+    "from": {
+     "scale": 94
+    }
+   },
+   "out": {
+    "type": "fade",
+    "dur": 0.14
+   }
+  },
+  "grouping": {
+   "words": 6
+  },
+  "options": [
+   {
+    "id": "tape",
+    "label": "Tape label",
+    "default": true,
+    "off": [
+     "shape:tape"
+    ]
+   },
+   {
+    "id": "ring",
+    "label": "Hand-drawn ring",
+    "default": true,
+    "off": [
+     "shape:ring"
+    ]
+   },
+   {
+    "id": "brush",
+    "label": "Brush underline",
+    "default": true,
+    "off": [
+     "shape:brush"
+    ]
+   },
+   {
+    "id": "glow",
+    "label": "Glow",
+    "default": true,
+    "off": [
+     "fx:key.glow"
+    ]
+   }
+  ],
+  "stacks": [
+   {
+    "label": "Lead · hero · tail",
+    "lines": [
+     [
+      "alt",
+      1
+     ],
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Lead pair · hero · tail",
+    "lines": [
+     [
+      "alt",
+      "*"
+     ],
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 4
+   },
+   {
+    "label": "Hero over tail",
+    "lines": [
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Lead · hero",
+    "lines": [
+     [
+      "alt",
+      "*"
+     ],
+     [
+      "key",
+      1
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Tape left · hero · tail right",
+    "lines": [
+     [
+      "alt",
+      "*",
+      "l"
+     ],
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      "*",
+      "r"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Hero · tail · tape",
+    "lines": [
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      "*"
+     ],
+     [
+      "alt",
+      1
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Hero only",
+    "lines": [
+     [
+      "key",
+      "*"
+     ]
+    ],
+    "min": 1,
+    "max": 2
+   },
+   {
+    "label": "Hero + lead & tail",
+    "arrange": "split",
+    "hero": "mid",
+    "lead": "above-left",
+    "tail": "below",
+    "heroRole": "key",
+    "min": 3
+   },
+   {
+    "label": "Hero + flanks",
+    "arrange": "split",
+    "hero": "mid",
+    "lead": "above-left",
+    "tail": "above-right",
+    "heroRole": "key",
+    "min": 3
+   },
+   {
+    "label": "Hero left, lead & tail right",
+    "lines": [
+     [
+      "key",
+      1,
+      "l"
+     ],
+     [
+      "alt",
+      "*",
+      "r"
+     ],
+     [
+      "base",
+      "*",
+      "r"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Lead right · hero · tail left",
+    "lines": [
+     [
+      "alt",
+      "*",
+      "r"
+     ],
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Hero + tail right",
+    "lines": [
+     [
+      "key",
+      1,
+      "l"
+     ],
+     [
+      "base",
+      "*",
+      "r"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Lead · hero · tail (left)",
+    "lines": [
+     [
+      "alt",
+      "*",
+      "l"
+     ],
+     [
+      "key",
+      1,
+      "l"
+     ],
+     [
+      "base",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Hero twice",
+    "lines": [
+     [
+      "alt",
+      "*"
+     ],
+     [
+      "key",
+      2
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 4
+   },
+   {
+    "label": "Tape pair · hero",
+    "lines": [
+     [
+      "alt",
+      2
+     ],
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 4
+   }
+  ]
+ },
+ {
+  "schema": "capkit-style/1",
+  "name": "Giant Word",
+  "look": "giant",
+  "description": "One huge word with the rest of the line set small beside it.",
+  "preview": {
+   "text": "only those who jump learn to fly",
+   "keyWords": [
+    6
+   ]
+  },
+  "roles": {
+   "base": {
+    "font": "Poppins-SemiBold",
+    "fallback": "Arial-BoldMT",
+    "size": 3.3,
+    "color": "#FFFFFF",
+    "case": "lower",
+    "tracking": -20,
+    "shadow": {
+     "color": "#000000",
+     "opacity": 45,
+     "dist": 0.083,
+     "blur": 0.28
+    }
+   },
+   "key": {
+    "font": "Poppins-Bold",
+    "fallback": "Arial-BoldMT",
+    "size": 16.1,
+    "color": "#FFFF00",
+    "case": "lower",
+    "tracking": -60,
+    "shadow": {
+     "color": "#000000",
+     "opacity": 35,
+     "dist": 0.023,
+     "blur": 0.08
+    },
+    "anim": {
+     "type": "pop",
+     "from": {
+      "scale": 108
+     }
+    }
+   }
+  },
+  "roleLabels": {
+   "base": "Small words",
+   "key": "Giant word"
+  },
+  "keys": {
+   "count": 1
+  },
+  "layout": {
+   "arrange": "split",
+   "width": 0.9,
+   "lineGap": 0.3,
+   "lead": "above-left",
+   "tail": "above-right"
+  },
+  "anim": {
+   "in": {
+    "type": "pop",
+    "from": {
+     "scale": 92
+    }
+   },
+   "out": {
+    "type": "fade",
+    "dur": 0.14
+   }
+  },
+  "grouping": {
+   "words": 5
+  },
+  "stacks": [
+   {
+    "label": "Small over giant",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Giant over small",
+    "lines": [
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Left · BIG · right",
+    "lines": [
+     [
+      "s",
+      "*",
+      "l"
+     ],
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      "r"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Giant + two flanks",
+    "arrange": "split",
+    "hero": "mid",
+    "lead": "above-left",
+    "tail": "above-right",
+    "min": 3
+   },
+   {
+    "label": "Hero + lead & tail",
+    "arrange": "split",
+    "hero": "mid",
+    "lead": "above-left",
+    "tail": "below",
+    "min": 3
+   },
+   {
+    "label": "Staggered",
+    "lines": [
+     [
+      "s",
+      "*",
+      "l"
+     ],
+     [
+      "b",
+      1,
+      "r"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Big · small · big",
+    "lines": [
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Giant only",
+    "lines": [
+     [
+      "b",
+      "*",
+      null
+     ]
+    ],
+    "min": 1
+   },
+   {
+    "label": "One line",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "arrange": "row",
+    "min": 3
+   },
+   {
+    "label": "Left-aligned",
+    "lines": [
+     [
+      "base",
+      "*",
+      "l"
+     ],
+     [
+      "key",
+      1,
+      "l"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Right-aligned",
+    "lines": [
+     [
+      "base",
+      "*",
+      "r"
+     ],
+     [
+      "key",
+      1,
+      "r"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Big pair · small",
+    "lines": [
+     [
+      "key",
+      2
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Big · two small lines",
+    "lines": [
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      1
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Three tiers",
+    "lines": [
+     [
+      "base",
+      1,
+      "l"
+     ],
+     [
+      "m",
+      1
+     ],
+     [
+      "key",
+      1,
+      "r"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Small · big · small · big",
+    "lines": [
+     [
+      "base",
+      1
+     ],
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      1
+     ],
+     [
+      "key",
+      "*"
+     ]
+    ],
+    "min": 4
+   },
+   {
+    "label": "Right hero, left tail",
+    "lines": [
+     [
+      "key",
+      1,
+      "r"
+     ],
+     [
+      "base",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Hero inline",
+    "lines": [],
+    "min": 3,
+    "arrange": "split",
+    "hero": "mid",
+    "lead": "inline",
+    "tail": "inline"
+   },
+   {
+    "label": "Hero, lead left · tail below",
+    "lines": [],
+    "min": 3,
+    "arrange": "split",
+    "hero": "mid",
+    "lead": "above-left",
+    "tail": "below"
+   },
+   {
+    "label": "Two rows, key row 2",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "key",
+      "*"
+     ]
+    ],
+    "min": 4,
+    "layout": {
+     "overlap": 0.02
+    }
+   },
+   {
+    "label": "Staircase down",
+    "lines": [
+     [
+      "base",
+      1,
+      "l"
+     ],
+     [
+      "m",
+      1,
+      "l"
+     ],
+     [
+      "key",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 3
+   }
+  ]
+ },
+ {
+  "schema": "capkit-style/1",
+  "name": "Pill Pairing",
+  "description": "Heavy white words with the key word in red on a black pill (Fonts Pairings).",
+  "preview": {
+   "text": "best font pairings ever",
+   "keyWords": [
+    2
+   ]
+  },
+  "roles": {
+   "base": {
+    "font": "EricaOne-Regular",
+    "fallback": "Impact",
+    "size": 8,
+    "color": "#FFFFFF",
+    "case": "capitalize",
+    "tracking": -10,
+    "stroke": {
+     "w": 0.07,
+     "color": "#000000",
+     "on": true
+    },
+    "shadow": {
+     "color": "#000000",
+     "opacity": 45,
+     "dist": 0.05,
+     "blur": 0.15
+    }
+   },
+   "key": {
+    "font": "Outfit-Bold",
+    "fallback": "Arial-BoldMT",
+    "size": 9.5,
+    "color": "#FF1F3D",
+    "case": "capitalize",
+    "tracking": -20,
+    "glow": {
+     "color": "#FF1F3D",
+     "intensity": 60,
+     "radius": 0.28
+    }
+   }
+  },
+  "roleLabels": {
+   "base": "Normal",
+   "key": "Keyword"
+  },
+  "keys": {
+   "count": 1
+  },
+  "layout": {
+   "arrange": "stack",
+   "width": 0.86,
+   "lineGap": 0.3,
+   "overlap": 0
+  },
+  "shapes": [
+   {
+    "id": "pill",
+    "type": "rect",
+    "target": "key",
+    "color": "#0D0D0D",
+    "padX": 0.35,
+    "padY": 0.28,
+    "round": 0.35
+   }
+  ],
+  "anim": {
+   "in": {
+    "type": "pop"
+   },
+   "out": {
+    "type": "fade",
+    "dur": 0.1
+   }
+  },
+  "grouping": {
+   "words": 4
+  },
+  "options": [
+   {
+    "id": "pill",
+    "label": "Black pill",
+    "default": true,
+    "off": [
+     "shape:pill"
+    ]
+   },
+   {
+    "id": "glow",
+    "label": "Glow",
+    "default": false,
+    "off": [
+     "fx:key.glow"
+    ]
+   }
+  ],
+  "stacks": [
+   {
+    "label": "Pill over words",
+    "lines": [
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Words over pill",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Small · BIG · small",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Staggered",
+    "lines": [
+     [
+      "s",
+      "*",
+      "l"
+     ],
+     [
+      "b",
+      1,
+      "r"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "One line",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "arrange": "row",
+    "min": 3
+   },
+   {
+    "label": "Zig-zag",
+    "lines": [
+     [
+      "s",
+      "*",
+      "l"
+     ],
+     [
+      "b",
+      1,
+      "r"
+     ],
+     [
+      "s",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Two small, one BIG",
+    "lines": [
+     [
+      "s",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "All big",
+    "lines": [
+     [
+      "b",
+      "*",
+      null
+     ]
+    ],
+    "min": 1
+   },
+   {
+    "label": "Left-aligned",
+    "lines": [
+     [
+      "base",
+      "*",
+      "l"
+     ],
+     [
+      "key",
+      1,
+      "l"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Right-aligned",
+    "lines": [
+     [
+      "base",
+      "*",
+      "r"
+     ],
+     [
+      "key",
+      1,
+      "r"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Big pair · small",
+    "lines": [
+     [
+      "key",
+      2
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Big · two small lines",
+    "lines": [
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      1
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Three tiers",
+    "lines": [
+     [
+      "base",
+      1,
+      "l"
+     ],
+     [
+      "m",
+      1
+     ],
+     [
+      "key",
+      1,
+      "r"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Small · big · small · big",
+    "lines": [
+     [
+      "base",
+      1
+     ],
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      1
+     ],
+     [
+      "key",
+      "*"
+     ]
+    ],
+    "min": 4
+   },
+   {
+    "label": "Right hero, left tail",
+    "lines": [
+     [
+      "key",
+      1,
+      "r"
+     ],
+     [
+      "base",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Hero inline",
+    "lines": [],
+    "min": 3,
+    "arrange": "split",
+    "hero": "mid",
+    "lead": "inline",
+    "tail": "inline"
+   },
+   {
+    "label": "Hero, lead left · tail below",
+    "lines": [],
+    "min": 3,
+    "arrange": "split",
+    "hero": "mid",
+    "lead": "above-left",
+    "tail": "below"
+   },
+   {
+    "label": "Two rows, key row 2",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "key",
+      "*"
+     ]
+    ],
+    "min": 4,
+    "layout": {
+     "overlap": 0.02
+    }
+   },
+   {
+    "label": "Staircase down",
+    "lines": [
+     [
+      "base",
+      1,
+      "l"
+     ],
+     [
+      "m",
+      1,
+      "l"
+     ],
+     [
+      "key",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 3
+   }
+  ]
+ },
+ {
+  "schema": "capkit-style/1",
+  "name": "Typeface Duo",
+  "description": "Light sans lines with one gradient script word floating over them.",
+  "preview": {
+   "text": "every june we create",
+   "keyWords": [
+    1
+   ]
+  },
+  "roles": {
+   "base": {
+    "font": "Outfit-Regular",
+    "fallback": "ArialMT",
+    "size": 8.2,
+    "color": "#FFFFFF",
+    "case": "none",
+    "tracking": -25,
+    "shadow": {
+     "color": "#000000",
+     "opacity": 40,
+     "dist": 0.04,
+     "blur": 0.18
+    }
+   },
+   "key": {
+    "font": "Sacramento-Regular",
+    "fallback": "Georgia-Italic",
+    "size": 13,
+    "color": "#B58CFF",
+    "case": "capitalize",
+    "tracking": 0,
+    "rot": -6,
+    "gradient": [
+     "#8B7BFF",
+     "#FF6FA8"
+    ],
+    "glow": {
+     "color": "#B58CFF",
+     "intensity": 45,
+     "radius": 0.25
+    }
+   }
+  },
+  "roleLabels": {
+   "base": "Sans",
+   "key": "Script"
+  },
+  "keys": {
+   "count": 1
+  },
+  "layout": {
+   "arrange": "stack",
+   "width": 0.88,
+   "lineGap": 0.05,
+   "overlap": 0.3
+  },
+  "anim": {
+   "in": {
+    "type": "rise"
+   },
+   "out": {
+    "type": "fade",
+    "dur": 0.12
+   }
+  },
+  "grouping": {
+   "words": 4
+  },
+  "options": [
+   {
+    "id": "glow",
+    "label": "Glow",
+    "default": true,
+    "off": [
+     "fx:key.glow"
+    ]
+   }
+  ],
+  "stacks": [
+   {
+    "label": "Script over sans",
+    "lines": [
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "min": 2,
+    "layout": {
+     "overlap": 0.32
+    }
+   },
+   {
+    "label": "Script under sans",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Sans · script · sans",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "min": 3,
+    "layout": {
+     "overlap": 0.3
+    }
+   },
+   {
+    "label": "Script drifting right",
+    "lines": [
+     [
+      "s",
+      "*",
+      "l"
+     ],
+     [
+      "b",
+      1,
+      "r"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Script drifting left",
+    "lines": [
+     [
+      "b",
+      1,
+      "l"
+     ],
+     [
+      "s",
+      "*",
+      "r"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "One line",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "arrange": "row",
+    "min": 3
+   },
+   {
+    "label": "Hero + lead & tail",
+    "arrange": "split",
+    "hero": "mid",
+    "lead": "above-left",
+    "tail": "below",
+    "min": 3
+   },
+   {
+    "label": "Script only",
+    "lines": [
+     [
+      "b",
+      "*",
+      null
+     ]
+    ],
+    "min": 1
+   },
+   {
+    "label": "Left-aligned",
+    "lines": [
+     [
+      "base",
+      "*",
+      "l"
+     ],
+     [
+      "key",
+      1,
+      "l"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Right-aligned",
+    "lines": [
+     [
+      "base",
+      "*",
+      "r"
+     ],
+     [
+      "key",
+      1,
+      "r"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Big pair · small",
+    "lines": [
+     [
+      "key",
+      2
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Big · two small lines",
+    "lines": [
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      1
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Three tiers",
+    "lines": [
+     [
+      "base",
+      1,
+      "l"
+     ],
+     [
+      "m",
+      1
+     ],
+     [
+      "key",
+      1,
+      "r"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Small · big · small · big",
+    "lines": [
+     [
+      "base",
+      1
+     ],
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      1
+     ],
+     [
+      "key",
+      "*"
+     ]
+    ],
+    "min": 4
+   },
+   {
+    "label": "Right hero, left tail",
+    "lines": [
+     [
+      "key",
+      1,
+      "r"
+     ],
+     [
+      "base",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Hero inline",
+    "lines": [],
+    "min": 3,
+    "arrange": "split",
+    "hero": "mid",
+    "lead": "inline",
+    "tail": "inline"
+   },
+   {
+    "label": "Hero, lead left · tail below",
+    "lines": [],
+    "min": 3,
+    "arrange": "split",
+    "hero": "mid",
+    "lead": "above-left",
+    "tail": "below"
+   },
+   {
+    "label": "Two rows, key row 2",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "key",
+      "*"
+     ]
+    ],
+    "min": 4,
+    "layout": {
+     "overlap": 0.02
+    }
+   },
+   {
+    "label": "Staircase down",
+    "lines": [
+     [
+      "base",
+      1,
+      "l"
+     ],
+     [
+      "m",
+      1,
+      "l"
+     ],
+     [
+      "key",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 3
+   }
+  ]
+ },
+ {
+  "schema": "capkit-style/1",
+  "name": "Smart Not Hard",
+  "description": "A staggered poster layout: tiny lead-in, huge word, crossed-out script and a heavy closer.",
+  "preview": {
+   "text": "we work smart not hard",
+   "keyWords": []
+  },
+  "roles": {
+   "base": {
+    "font": "BricolageGrotesque-Bold",
+    "fallback": "Arial-BoldMT",
+    "size": 5,
+    "color": "#FFFFFF",
+    "case": "lower",
+    "tracking": -30
+   },
+   "key": {
+    "font": "BricolageGrotesque-Bold",
+    "fallback": "Arial-BoldMT",
+    "size": 13,
+    "color": "#FFFFFF",
+    "case": "lower",
+    "tracking": -50,
+    "glow": {
+     "color": "#8B5CF6",
+     "intensity": 60,
+     "radius": 0.3
+    }
+   },
+   "alt": {
+    "font": "NothingYouCouldDo",
+    "fallback": "Georgia-Italic",
+    "size": 8.5,
+    "color": "#C9B8FF",
+    "case": "lower",
+    "tracking": 0,
+    "rot": -7
+   },
+   "x1": {
+    "font": "BricolageGrotesque-Bold",
+    "fallback": "Arial-BoldMT",
+    "size": 8.5,
+    "color": "#FFFFFF",
+    "case": "lower",
+    "tracking": -40
+   },
+   "x2": {
+    "font": "BricolageGrotesque-Bold",
+    "fallback": "Arial-BoldMT",
+    "size": 10.5,
+    "color": "#FFFFFF",
+    "case": "lower",
+    "tracking": -45
+   }
+  },
+  "roleLabels": {
+   "base": "Lead-in",
+   "key": "Huge word",
+   "alt": "Script",
+   "x1": "Medium",
+   "x2": "Closer"
+  },
+  "keys": {
+   "count": 0
+  },
+  "layout": {
+   "arrange": "stack",
+   "width": 0.88,
+   "lineGap": 0.02,
+   "overlap": 0.2
+  },
+  "shapes": [
+   {
+    "id": "strike",
+    "type": "line",
+    "target": "alt",
+    "color": "#C9B8FF",
+    "w": 0.035,
+    "offset": -0.3,
+    "len": 1.7,
+    "rot": -3,
+    "draw": 0.3
+   },
+   {
+    "id": "rule",
+    "type": "line",
+    "target": "x2",
+    "color": "#C9B8FF",
+    "w": 0.05,
+    "offset": -0.92,
+    "len": 1,
+    "draw": 0.3
+   }
+  ],
+  "anim": {
+   "in": {
+    "type": "rise"
+   },
+   "out": {
+    "type": "fade",
+    "dur": 0.1
+   }
+  },
+  "grouping": {
+   "words": 5
+  },
+  "options": [
+   {
+    "id": "glow",
+    "label": "Glow",
+    "default": true,
+    "off": [
+     "fx:key.glow"
+    ]
+   },
+   {
+    "id": "lines",
+    "label": "Strike & rule lines",
+    "default": true,
+    "off": [
+     "shape:strike",
+     "shape:rule"
+    ]
+   }
+  ],
+  "modes": {
+   "1": {
+    "wordFx": {
+     "0": {
+      "role": "key"
+     }
+    }
+   },
+   "2": {
+    "wordFx": {
+     "0": {
+      "role": "key",
+      "al": "left"
+     },
+     "1": {
+      "role": "alt",
+      "al": "right",
+      "breakBefore": true,
+      "dx": 0.15
+     }
+    }
+   },
+   "3": {
+    "wordFx": {
+     "0": {
+      "role": "base",
+      "al": "left"
+     },
+     "1": {
+      "role": "key",
+      "al": "left",
+      "breakBefore": true
+     },
+     "2": {
+      "role": "x2",
+      "al": "right",
+      "breakBefore": true
+     }
+    }
+   },
+   "4": {
+    "wordFx": {
+     "0": {
+      "role": "base",
+      "al": "left"
+     },
+     "1": {
+      "role": "key",
+      "al": "left",
+      "breakBefore": true
+     },
+     "2": {
+      "role": "alt",
+      "al": "left",
+      "breakBefore": true,
+      "dx": 0.35
+     },
+     "3": {
+      "role": "x2",
+      "al": "right",
+      "breakBefore": true
+     }
+    }
+   },
+   "5": {
+    "wordFx": {
+     "0": {
+      "role": "base",
+      "al": "left"
+     },
+     "1": {
+      "role": "x1",
+      "al": "left",
+      "breakBefore": true
+     },
+     "2": {
+      "role": "key",
+      "al": "left",
+      "breakBefore": true
+     },
+     "3": {
+      "role": "alt",
+      "al": "left",
+      "breakBefore": true,
+      "dx": 0.3
+     },
+     "4": {
+      "role": "x2",
+      "al": "right",
+      "breakBefore": true
+     }
+    }
+   },
+   "6": {
+    "wordFx": {
+     "0": {
+      "role": "base",
+      "al": "left"
+     },
+     "1": {
+      "role": "base"
+     },
+     "2": {
+      "role": "key",
+      "al": "left",
+      "breakBefore": true
+     },
+     "3": {
+      "role": "alt",
+      "al": "left",
+      "breakBefore": true,
+      "dx": 0.3
+     },
+     "4": {
+      "role": "x2",
+      "al": "right",
+      "breakBefore": true
+     },
+     "5": {
+      "role": "x2"
+     }
+    }
+   },
+   "7": {
+    "wordFx": {
+     "0": {
+      "role": "base",
+      "al": "left"
+     },
+     "1": {
+      "role": "base"
+     },
+     "2": {
+      "role": "x1",
+      "al": "left",
+      "breakBefore": true
+     },
+     "3": {
+      "role": "key",
+      "al": "left",
+      "breakBefore": true
+     },
+     "4": {
+      "role": "alt",
+      "al": "left",
+      "breakBefore": true,
+      "dx": 0.3
+     },
+     "5": {
+      "role": "x2",
+      "al": "right",
+      "breakBefore": true
+     },
+     "6": {
+      "role": "x2"
+     }
+    }
+   }
+  },
+  "stacks": [
+   {
+    "label": "Left poster",
+    "lines": [
+     [
+      "base",
+      "*",
+      "l"
+     ],
+     [
+      "x1",
+      "*",
+      "l"
+     ],
+     [
+      "key",
+      1,
+      "l"
+     ],
+     [
+      "alt",
+      1,
+      "l",
+      {
+       "dx": 0.3
+      }
+     ],
+     [
+      "x2",
+      "*",
+      "r"
+     ]
+    ],
+    "min": 5
+   },
+   {
+    "label": "Left poster (short)",
+    "lines": [
+     [
+      "base",
+      1,
+      "l"
+     ],
+     [
+      "key",
+      1,
+      "l"
+     ],
+     [
+      "alt",
+      1,
+      "l",
+      {
+       "dx": 0.35
+      }
+     ],
+     [
+      "x2",
+      "*",
+      "r"
+     ]
+    ],
+    "min": 4,
+    "max": 4
+   },
+   {
+    "label": "Left poster (3)",
+    "lines": [
+     [
+      "base",
+      1,
+      "l"
+     ],
+     [
+      "key",
+      1,
+      "l"
+     ],
+     [
+      "x2",
+      1,
+      "r"
+     ]
+    ],
+    "min": 3,
+    "max": 3
+   },
+   {
+    "label": "Script cross",
+    "lines": [
+     [
+      "key",
+      1,
+      "l"
+     ],
+     [
+      "alt",
+      1,
+      "r",
+      {
+       "dx": 0.15
+      }
+     ]
+    ],
+    "min": 2,
+    "max": 2
+   },
+   {
+    "label": "Centred poster",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "key",
+      1
+     ],
+     [
+      "alt",
+      1
+     ],
+     [
+      "x2",
+      "*"
+     ]
+    ],
+    "min": 4
+   },
+   {
+    "label": "Big · script · closer",
+    "lines": [
+     [
+      "key",
+      1
+     ],
+     [
+      "alt",
+      1,
+      "l",
+      {
+       "dx": 0.2
+      }
+     ],
+     [
+      "x2",
+      "*",
+      "r"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Lead pair · huge · closer",
+    "lines": [
+     [
+      "base",
+      2,
+      "l"
+     ],
+     [
+      "key",
+      1
+     ],
+     [
+      "x2",
+      "*",
+      "r"
+     ]
+    ],
+    "min": 4
+   },
+   {
+    "label": "Huge word, script under",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "key",
+      1
+     ],
+     [
+      "alt",
+      1
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Staggered",
+    "lines": [
+     [
+      "base",
+      "*",
+      "l"
+     ],
+     [
+      "key",
+      1,
+      "r"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Huge only",
+    "lines": [
+     [
+      "key",
+      "*"
+     ]
+    ],
+    "min": 1
+   },
+   {
+    "label": "Right poster",
+    "lines": [
+     [
+      "base",
+      "*",
+      "r"
+     ],
+     [
+      "x1",
+      "*",
+      "r"
+     ],
+     [
+      "key",
+      1,
+      "r"
+     ],
+     [
+      "alt",
+      1,
+      "r"
+     ],
+     [
+      "x2",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 5
+   },
+   {
+    "label": "Script first",
+    "lines": [
+     [
+      "alt",
+      1,
+      "l"
+     ],
+     [
+      "key",
+      1
+     ],
+     [
+      "x2",
+      "*",
+      "r"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Huge, script, lead",
+    "lines": [
+     [
+      "key",
+      1
+     ],
+     [
+      "alt",
+      1
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Closer first",
+    "lines": [
+     [
+      "x2",
+      1,
+      "r"
+     ],
+     [
+      "key",
+      1,
+      "l"
+     ],
+     [
+      "alt",
+      "*"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Two huge",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "key",
+      2
+     ],
+     [
+      "x2",
+      "*"
+     ]
+    ],
+    "min": 4
+   },
+   {
+    "label": "Medium ladder",
+    "lines": [
+     [
+      "x1",
+      1,
+      "l"
+     ],
+     [
+      "x1",
+      1
+     ],
+     [
+      "key",
+      1,
+      "r"
+     ],
+     [
+      "x2",
+      "*"
+     ]
+    ],
+    "min": 4
+   }
+  ]
+ },
+ {
+  "schema": "capkit-style/1",
+  "name": "Boxed Agency",
+  "description": "Every kind of word on its own box: black, white and lime.",
+  "preview": {
+   "text": "we are creative marketing agency",
+   "keyWords": [
+    2,
+    3
+   ]
+  },
+  "roles": {
+   "base": {
+    "font": "BricolageGrotesque-Bold",
+    "fallback": "Arial-BoldMT",
+    "size": 6.2,
+    "color": "#FFFFFF",
+    "case": "none",
+    "tracking": -20
+   },
+   "key": {
+    "font": "BricolageGrotesque-Bold",
+    "fallback": "Arial-BoldMT",
+    "size": 8.6,
+    "color": "#111111",
+    "case": "none",
+    "tracking": -30,
+    "glow": {
+     "color": "#FFFFFF",
+     "intensity": 45,
+     "radius": 0.22
+    }
+   },
+   "alt": {
+    "font": "Boldonse-Regular",
+    "fallback": "Impact",
+    "size": 5.2,
+    "color": "#111111",
+    "case": "upper",
+    "tracking": 0,
+    "glow": {
+     "color": "#FFFFFF",
+     "intensity": 45,
+     "radius": 0.22
+    }
+   }
+  },
+  "roleLabels": {
+   "base": "Black box",
+   "key": "White box",
+   "alt": "Lime box"
+  },
+  "keys": {
+   "count": 2,
+   "alt": true
+  },
+  "layout": {
+   "arrange": "stack",
+   "width": 0.84,
+   "lineGap": 0.2,
+   "overlap": 0
+  },
+  "shapes": [
+   {
+    "id": "black",
+    "type": "rect",
+    "target": "base",
+    "color": "#0D0D0D",
+    "padX": 0.3,
+    "padY": 0.22
+   },
+   {
+    "id": "white",
+    "type": "rect",
+    "target": "key",
+    "color": "#F4F4F4",
+    "padX": 0.3,
+    "padY": 0.2,
+    "rot": -2
+   },
+   {
+    "id": "lime",
+    "type": "rect",
+    "target": "alt",
+    "color": "#B6F500",
+    "padX": 0.35,
+    "padY": 0.3,
+    "rot": 1.5
+   }
+  ],
+  "anim": {
+   "in": {
+    "type": "pop"
+   },
+   "out": {
+    "type": "fade",
+    "dur": 0.08
+   }
+  },
+  "grouping": {
+   "words": 5
+  },
+  "options": [
+   {
+    "id": "glow",
+    "label": "Glow",
+    "default": false,
+    "off": [
+     "fx:key.glow",
+     "fx:alt.glow"
+    ]
+   }
+  ],
+  "stacks": [
+   {
+    "label": "Box ladder",
+    "cycle": {
+     "roles": [
+      "base",
+      "key",
+      "alt"
+     ],
+     "per": 1,
+     "al": "c"
+    },
+    "min": 2
+   },
+   {
+    "label": "Box ladder (zig-zag)",
+    "cycle": {
+     "roles": [
+      "base",
+      "key",
+      "alt"
+     ],
+     "per": 1,
+     "al": "alt"
+    },
+    "min": 3
+   },
+   {
+    "label": "Black · white · lime",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "key",
+      1
+     ],
+     [
+      "alt",
+      1
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "White hero over blacks",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "key",
+      1
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Lime closer",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "alt",
+      1
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Pairs of boxes",
+    "lines": [
+     [
+      "base",
+      2
+     ],
+     [
+      "key",
+      2
+     ],
+     [
+      "alt",
+      "*"
+     ]
+    ],
+    "min": 5
+   },
+   {
+    "label": "Staggered boxes",
+    "lines": [
+     [
+      "base",
+      "*",
+      "l"
+     ],
+     [
+      "key",
+      1,
+      "r"
+     ],
+     [
+      "alt",
+      1,
+      "l"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "One line",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "arrange": "row",
+    "min": 3
+   },
+   {
+    "label": "Box ladder (right)",
+    "cycle": {
+     "roles": [
+      "base",
+      "key",
+      "alt"
+     ],
+     "per": 1,
+     "al": "r"
+    },
+    "min": 2
+   },
+   {
+    "label": "Box ladder (left)",
+    "cycle": {
+     "roles": [
+      "base",
+      "key",
+      "alt"
+     ],
+     "per": 1,
+     "al": "l"
+    },
+    "min": 2
+   },
+   {
+    "label": "White boxes · black closer",
+    "lines": [
+     [
+      "key",
+      "*"
+     ],
+     [
+      "base",
+      1
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Lime lead · white hero · black",
+    "lines": [
+     [
+      "alt",
+      1
+     ],
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Two white boxes",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "key",
+      2
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Black rows · lime closer (left)",
+    "lines": [
+     [
+      "base",
+      "*",
+      "l"
+     ],
+     [
+      "alt",
+      1,
+      "l"
+     ]
+    ],
+    "min": 2
+   }
+  ]
+ },
+ {
+  "schema": "capkit-style/1",
+  "name": "Clarity Highlight",
+  "description": "Big black-weight word on a pink highlighter box, small lines around it.",
+  "preview": {
+   "text": "action creates clarity not overthinking",
+   "keyWords": [
+    2
+   ]
+  },
+  "roles": {
+   "base": {
+    "font": "Outfit-Bold",
+    "fallback": "Arial-BoldMT",
+    "size": 4.8,
+    "color": "#FFFFFF",
+    "case": "none",
+    "tracking": -20,
+    "shadow": {
+     "color": "#000000",
+     "opacity": 55,
+     "dist": 0.06,
+     "blur": 0.2
+    }
+   },
+   "key": {
+    "font": "Inter-Black",
+    "fallback": "Arial-BoldMT",
+    "size": 12.5,
+    "color": "#1E1E1E",
+    "case": "lower",
+    "tracking": -50,
+    "glow": {
+     "color": "#FF7AB6",
+     "intensity": 55,
+     "radius": 0.3
+    }
+   }
+  },
+  "roleLabels": {
+   "base": "Small words",
+   "key": "Big word"
+  },
+  "keys": {
+   "count": 1
+  },
+  "layout": {
+   "arrange": "split",
+   "width": 0.88,
+   "lineGap": 0.28,
+   "lead": "above",
+   "tail": "below"
+  },
+  "shapes": [
+   {
+    "id": "mark",
+    "type": "rect",
+    "target": "hero",
+    "color": "#F7C3DD",
+    "padX": 0.14,
+    "padY": 0.16,
+    "opacity": 94
+   },
+   {
+    "id": "under",
+    "type": "line",
+    "target": "lead",
+    "color": "#FFFFFF",
+    "w": 0.05,
+    "offset": 0.2,
+    "len": 1
+   }
+  ],
+  "anim": {
+   "in": {
+    "type": "pop"
+   },
+   "out": {
+    "type": "fade",
+    "dur": 0.1
+   }
+  },
+  "grouping": {
+   "words": 5
+  },
+  "options": [
+   {
+    "id": "mark",
+    "label": "Pink highlight",
+    "default": true,
+    "off": [
+     "shape:mark"
+    ]
+   },
+   {
+    "id": "under",
+    "label": "Underline",
+    "default": true,
+    "off": [
+     "shape:under"
+    ]
+   },
+   {
+    "id": "glow",
+    "label": "Glow",
+    "default": false,
+    "off": [
+     "fx:key.glow"
+    ]
+   }
+  ],
+  "stacks": [
+   {
+    "label": "Big word + small lines",
+    "arrange": "split",
+    "hero": "mid",
+    "lead": "above-left",
+    "tail": "below",
+    "min": 3
+   },
+   {
+    "label": "Big word + flanks",
+    "arrange": "split",
+    "hero": "mid",
+    "lead": "above-left",
+    "tail": "above-right",
+    "min": 3
+   },
+   {
+    "label": "Small · BIG · small",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Small over BIG",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "BIG over small",
+    "lines": [
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Staggered",
+    "lines": [
+     [
+      "s",
+      "*",
+      "l"
+     ],
+     [
+      "b",
+      1,
+      "r"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Big · small · big",
+    "lines": [
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Highlight only",
+    "lines": [
+     [
+      "b",
+      "*",
+      null
+     ]
+    ],
+    "min": 1
+   },
+   {
+    "label": "Left-aligned",
+    "lines": [
+     [
+      "base",
+      "*",
+      "l"
+     ],
+     [
+      "key",
+      1,
+      "l"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Right-aligned",
+    "lines": [
+     [
+      "base",
+      "*",
+      "r"
+     ],
+     [
+      "key",
+      1,
+      "r"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Big pair · small",
+    "lines": [
+     [
+      "key",
+      2
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Big · two small lines",
+    "lines": [
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      1
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Three tiers",
+    "lines": [
+     [
+      "base",
+      1,
+      "l"
+     ],
+     [
+      "m",
+      1
+     ],
+     [
+      "key",
+      1,
+      "r"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Small · big · small · big",
+    "lines": [
+     [
+      "base",
+      1
+     ],
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      1
+     ],
+     [
+      "key",
+      "*"
+     ]
+    ],
+    "min": 4
+   },
+   {
+    "label": "Right hero, left tail",
+    "lines": [
+     [
+      "key",
+      1,
+      "r"
+     ],
+     [
+      "base",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Hero inline",
+    "lines": [],
+    "min": 3,
+    "arrange": "split",
+    "hero": "mid",
+    "lead": "inline",
+    "tail": "inline"
+   },
+   {
+    "label": "Hero, lead left · tail below",
+    "lines": [],
+    "min": 3,
+    "arrange": "split",
+    "hero": "mid",
+    "lead": "above-left",
+    "tail": "below"
+   },
+   {
+    "label": "Two rows, key row 2",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "key",
+      "*"
+     ]
+    ],
+    "min": 4,
+    "layout": {
+     "overlap": 0.02
+    }
+   },
+   {
+    "label": "Staircase down",
+    "lines": [
+     [
+      "base",
+      1,
+      "l"
+     ],
+     [
+      "m",
+      1,
+      "l"
+     ],
+     [
+      "key",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 3
+   }
+  ]
+ },
+ {
+  "schema": "capkit-style/1",
+  "name": "Money & Power",
+  "description": "Wide display caps over a tall condensed word, all in red.",
+  "preview": {
+   "text": "money and power built",
+   "keyWords": [
+    2
+   ]
+  },
+  "roles": {
+   "base": {
+    "font": "Boldonse-Regular",
+    "fallback": "Impact",
+    "size": 5.2,
+    "color": "#FF3B30",
+    "case": "upper",
+    "tracking": 0,
+    "shadow": {
+     "color": "#000000",
+     "opacity": 40,
+     "dist": 0.05,
+     "blur": 0.15
+    },
+    "glow": {
+     "color": "#FF3B30",
+     "intensity": 60,
+     "radius": 0.3
+    },
+    "gradient": {
+     "on": false,
+     "colors": [
+      "#FF3B30",
+      "#FF8A00"
+     ]
+    }
+   },
+   "key": {
+    "font": "BigShoulders-Bold",
+    "fallback": "Impact",
+    "size": 14,
+    "color": "#FF3B30",
+    "case": "upper",
+    "tracking": 0,
+    "shadow": {
+     "color": "#000000",
+     "opacity": 40,
+     "dist": 0.04,
+     "blur": 0.12
+    },
+    "glow": {
+     "color": "#FF3B30",
+     "intensity": 60,
+     "radius": 0.3
+    },
+    "gradient": {
+     "on": false,
+     "colors": [
+      "#FF3B30",
+      "#FFB000"
+     ]
+    }
+   }
+  },
+  "roleLabels": {
+   "base": "Wide",
+   "key": "Condensed"
+  },
+  "keys": {
+   "count": 1
+  },
+  "layout": {
+   "arrange": "stack",
+   "width": 0.88,
+   "lineGap": 0.18,
+   "overlap": 0.04
+  },
+  "anim": {
+   "in": {
+    "type": "punch"
+   },
+   "out": {
+    "type": "fade",
+    "dur": 0.08
+   }
+  },
+  "grouping": {
+   "words": 4
+  },
+  "options": [
+   {
+    "id": "glow",
+    "label": "Glow",
+    "default": false,
+    "off": [
+     "fx:base.glow",
+     "fx:key.glow"
+    ]
+   },
+   {
+    "id": "gradient",
+    "label": "Gradient",
+    "default": false,
+    "off": [],
+    "on": [
+     "fx:base.gradient",
+     "fx:key.gradient"
+    ]
+   }
+  ],
+  "stacks": [
+   {
+    "label": "Condensed over wide",
+    "lines": [
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Wide over condensed",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Two condensed",
+    "lines": [
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "b",
+      "*",
+      null
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Small · BIG · small",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Staggered",
+    "lines": [
+     [
+      "s",
+      "*",
+      "l"
+     ],
+     [
+      "b",
+      1,
+      "r"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Staggered (flip)",
+    "lines": [
+     [
+      "b",
+      1,
+      "l"
+     ],
+     [
+      "s",
+      "*",
+      "r"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "One line",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "arrange": "row",
+    "min": 3
+   },
+   {
+    "label": "Small · two BIG · small",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      2,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "min": 4
+   },
+   {
+    "label": "All big",
+    "lines": [
+     [
+      "b",
+      "*",
+      null
+     ]
+    ],
+    "min": 1
+   },
+   {
+    "label": "Left-aligned",
+    "lines": [
+     [
+      "base",
+      "*",
+      "l"
+     ],
+     [
+      "key",
+      1,
+      "l"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Right-aligned",
+    "lines": [
+     [
+      "base",
+      "*",
+      "r"
+     ],
+     [
+      "key",
+      1,
+      "r"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Big pair · small",
+    "lines": [
+     [
+      "key",
+      2
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Big · two small lines",
+    "lines": [
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      1
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Three tiers",
+    "lines": [
+     [
+      "base",
+      1,
+      "l"
+     ],
+     [
+      "m",
+      1
+     ],
+     [
+      "key",
+      1,
+      "r"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Small · big · small · big",
+    "lines": [
+     [
+      "base",
+      1
+     ],
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      1
+     ],
+     [
+      "key",
+      "*"
+     ]
+    ],
+    "min": 4
+   },
+   {
+    "label": "Right hero, left tail",
+    "lines": [
+     [
+      "key",
+      1,
+      "r"
+     ],
+     [
+      "base",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Hero inline",
+    "lines": [],
+    "min": 3,
+    "arrange": "split",
+    "hero": "mid",
+    "lead": "inline",
+    "tail": "inline"
+   },
+   {
+    "label": "Hero, lead left · tail below",
+    "lines": [],
+    "min": 3,
+    "arrange": "split",
+    "hero": "mid",
+    "lead": "above-left",
+    "tail": "below"
+   },
+   {
+    "label": "Two rows, key row 2",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "key",
+      "*"
+     ]
+    ],
+    "min": 4,
+    "layout": {
+     "overlap": 0.02
+    }
+   },
+   {
+    "label": "Staircase down",
+    "lines": [
+     [
+      "base",
+      1,
+      "l"
+     ],
+     [
+      "m",
+      1,
+      "l"
+     ],
+     [
+      "key",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 3
+   }
+  ]
+ },
+ {
+  "schema": "capkit-style/1",
+  "name": "Passion Culture",
+  "description": "Tall elegant serif caps with an italic serif word crossing over them.",
+  "preview": {
+   "text": "passion drives culture",
+   "keyWords": [
+    2
+   ]
+  },
+  "roles": {
+   "base": {
+    "font": "Italiana-Regular",
+    "fallback": "Georgia",
+    "size": 11,
+    "color": "#F0384A",
+    "case": "upper",
+    "tracking": 10,
+    "shadow": {
+     "color": "#000000",
+     "opacity": 35,
+     "dist": 0.04,
+     "blur": 0.15
+    },
+    "glow": {
+     "color": "#F0384A",
+     "intensity": 55,
+     "radius": 0.3
+    }
+   },
+   "key": {
+    "font": "InstrumentSerif-Italic",
+    "fallback": "Georgia-Italic",
+    "size": 15,
+    "color": "#FF5A6A",
+    "case": "lower",
+    "tracking": -20,
+    "rot": -4,
+    "shadow": {
+     "color": "#000000",
+     "opacity": 40,
+     "dist": 0.03,
+     "blur": 0.12
+    },
+    "glow": {
+     "color": "#F0384A",
+     "intensity": 55,
+     "radius": 0.3
+    }
+   }
+  },
+  "roleLabels": {
+   "base": "Tall serif",
+   "key": "Italic serif"
+  },
+  "keys": {
+   "count": 1
+  },
+  "layout": {
+   "arrange": "stack",
+   "width": 0.88,
+   "lineGap": -0.12,
+   "overlap": 0.35
+  },
+  "anim": {
+   "in": {
+    "type": "fade",
+    "dur": 0.2
+   },
+   "out": {
+    "type": "fade",
+    "dur": 0.12
+   }
+  },
+  "grouping": {
+   "words": 4
+  },
+  "options": [
+   {
+    "id": "glow",
+    "label": "Glow",
+    "default": false,
+    "off": [
+     "fx:base.glow",
+     "fx:key.glow"
+    ]
+   }
+  ],
+  "stacks": [
+   {
+    "label": "Serif over italic",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ]
+    ],
+    "min": 2,
+    "layout": {
+     "overlap": 0.35
+    }
+   },
+   {
+    "label": "Italic over serif",
+    "lines": [
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "min": 2,
+    "layout": {
+     "overlap": 0.35
+    }
+   },
+   {
+    "label": "Small · BIG · small",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "min": 3,
+    "layout": {
+     "overlap": 0.3
+    }
+   },
+   {
+    "label": "Drifting",
+    "lines": [
+     [
+      "s",
+      "*",
+      "l"
+     ],
+     [
+      "b",
+      1,
+      "r"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Zig-zag",
+    "lines": [
+     [
+      "s",
+      "*",
+      "l"
+     ],
+     [
+      "b",
+      1,
+      "r"
+     ],
+     [
+      "s",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "One line",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "arrange": "row",
+    "min": 3
+   },
+   {
+    "label": "Staircase",
+    "lines": [
+     [
+      "s",
+      1,
+      "l"
+     ],
+     [
+      "m",
+      1,
+      "l"
+     ],
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      "r"
+     ]
+    ],
+    "min": 4
+   },
+   {
+    "label": "Italic only",
+    "lines": [
+     [
+      "b",
+      "*",
+      null
+     ]
+    ],
+    "min": 1
+   },
+   {
+    "label": "Left-aligned",
+    "lines": [
+     [
+      "base",
+      "*",
+      "l"
+     ],
+     [
+      "key",
+      1,
+      "l"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Right-aligned",
+    "lines": [
+     [
+      "base",
+      "*",
+      "r"
+     ],
+     [
+      "key",
+      1,
+      "r"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Big pair · small",
+    "lines": [
+     [
+      "key",
+      2
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Big · two small lines",
+    "lines": [
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      1
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Three tiers",
+    "lines": [
+     [
+      "base",
+      1,
+      "l"
+     ],
+     [
+      "m",
+      1
+     ],
+     [
+      "key",
+      1,
+      "r"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Small · big · small · big",
+    "lines": [
+     [
+      "base",
+      1
+     ],
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      1
+     ],
+     [
+      "key",
+      "*"
+     ]
+    ],
+    "min": 4
+   },
+   {
+    "label": "Right hero, left tail",
+    "lines": [
+     [
+      "key",
+      1,
+      "r"
+     ],
+     [
+      "base",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Hero inline",
+    "lines": [],
+    "min": 3,
+    "arrange": "split",
+    "hero": "mid",
+    "lead": "inline",
+    "tail": "inline"
+   },
+   {
+    "label": "Hero, lead left · tail below",
+    "lines": [],
+    "min": 3,
+    "arrange": "split",
+    "hero": "mid",
+    "lead": "above-left",
+    "tail": "below"
+   },
+   {
+    "label": "Two rows, key row 2",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "key",
+      "*"
+     ]
+    ],
+    "min": 4,
+    "layout": {
+     "overlap": 0.02
+    }
+   },
+   {
+    "label": "Staircase down",
+    "lines": [
+     [
+      "base",
+      1,
+      "l"
+     ],
+     [
+      "m",
+      1,
+      "l"
+     ],
+     [
+      "key",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 3
+   }
+  ]
+ },
+ {
+  "schema": "capkit-style/1",
+  "name": "Creator Studio",
+  "description": "Every word in its own font and colour, taking turns.",
+  "preview": {
+   "text": "creator studio for everyone",
+   "keyWords": [
+    1
+   ]
+  },
+  "roles": {
+   "base": {
+    "font": "Inter-Black",
+    "fallback": "Arial-BoldMT",
+    "size": 8,
+    "color": "#FFFFFF",
+    "case": "none",
+    "tracking": -40,
+    "glow": {
+     "color": "#FFFFFF",
+     "intensity": 50,
+     "radius": 0.25
+    }
+   },
+   "key": {
+    "font": "Inter-Black",
+    "fallback": "Arial-BoldMT",
+    "size": 8.6,
+    "color": "#7FF0D9",
+    "case": "none",
+    "tracking": -40,
+    "glow": {
+     "color": "#7FF0D9",
+     "intensity": 50,
+     "radius": 0.25
+    }
+   },
+   "alt": {
+    "font": "YoungSerif-Regular",
+    "fallback": "Georgia",
+    "size": 8.6,
+    "color": "#C9B8FF",
+    "case": "none",
+    "tracking": -10,
+    "glow": {
+     "color": "#C9B8FF",
+     "intensity": 50,
+     "radius": 0.25
+    }
+   },
+   "x1": {
+    "font": "NothingYouCouldDo",
+    "fallback": "Georgia-Italic",
+    "size": 8.6,
+    "color": "#FF7AB6",
+    "case": "none",
+    "tracking": 0,
+    "glow": {
+     "color": "#FF7AB6",
+     "intensity": 50,
+     "radius": 0.25
+    }
+   },
+   "x2": {
+    "font": "Italiana-Regular",
+    "fallback": "Georgia",
+    "size": 9.2,
+    "color": "#FFE45E",
+    "case": "none",
+    "tracking": 0,
+    "glow": {
+     "color": "#FFE45E",
+     "intensity": 50,
+     "radius": 0.25
+    }
+   }
+  },
+  "roleLabels": {
+   "base": "White sans",
+   "key": "Mint sans",
+   "alt": "Lilac serif",
+   "x1": "Pink script",
+   "x2": "Yellow serif"
+  },
+  "cycle": [
+   "base",
+   "key",
+   "alt",
+   "x1",
+   "x2"
+  ],
+  "keys": {
+   "count": 0
+  },
+  "layout": {
+   "arrange": "row",
+   "width": 0.9,
+   "gap": 0.16,
+   "lineGap": 0.1,
+   "wrap": 3
+  },
+  "anim": {
+   "in": {
+    "type": "pop"
+   },
+   "out": {
+    "type": "fade",
+    "dur": 0.1
+   }
+  },
+  "grouping": {
+   "words": 5
+  },
+  "options": [
+   {
+    "id": "glow",
+    "label": "Glow",
+    "default": false,
+    "off": [
+     "fx:base.glow",
+     "fx:key.glow",
+     "fx:alt.glow",
+     "fx:x1.glow",
+     "fx:x2.glow"
+    ]
+   }
+  ],
+  "stacks": [
+   {
+    "label": "One line, every font",
+    "cycle": {
+     "roles": [
+      "base",
+      "key",
+      "alt",
+      "x1",
+      "x2"
+     ],
+     "per": 1,
+     "al": "c"
+    },
+    "min": 2,
+    "max": 7,
+    "arrange": "row",
+    "wrap": "n"
+   },
+   {
+    "label": "Stack, every font",
+    "cycle": {
+     "roles": [
+      "base",
+      "key",
+      "alt",
+      "x1",
+      "x2"
+     ],
+     "per": 1,
+     "al": "c"
+    },
+    "min": 2
+   },
+   {
+    "label": "Zig-zag stack",
+    "cycle": {
+     "roles": [
+      "base",
+      "key",
+      "alt",
+      "x1",
+      "x2"
+     ],
+     "per": 1,
+     "al": "alt"
+    },
+    "min": 3
+   },
+   {
+    "label": "Pairs per line",
+    "cycle": {
+     "roles": [
+      "base",
+      "key",
+      "alt",
+      "x1",
+      "x2"
+     ],
+     "per": 2,
+     "al": "c"
+    },
+    "min": 4
+   },
+   {
+    "label": "Two lines",
+    "cycle": {
+     "roles": [
+      "base",
+      "key",
+      "alt",
+      "x1",
+      "x2"
+     ],
+     "per": 1,
+     "al": "c"
+    },
+    "min": 3,
+    "max": 7,
+    "arrange": "row",
+    "wrap": "half"
+   },
+   {
+    "label": "Serif line · sans · script",
+    "lines": [
+     [
+      "alt",
+      "*"
+     ],
+     [
+      "base",
+      1
+     ],
+     [
+      "x1",
+      "*"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Mint hero",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Stair-step (left)",
+    "cycle": {
+     "roles": [
+      "base",
+      "key",
+      "alt",
+      "x1",
+      "x2"
+     ],
+     "per": 1,
+     "al": "l"
+    },
+    "min": 3
+   },
+   {
+    "label": "Stair-step (right)",
+    "cycle": {
+     "roles": [
+      "base",
+      "key",
+      "alt",
+      "x1",
+      "x2"
+     ],
+     "per": 1,
+     "al": "r"
+    },
+    "min": 3
+   },
+   {
+    "label": "Three words a line",
+    "cycle": {
+     "roles": [
+      "base",
+      "key",
+      "alt",
+      "x1",
+      "x2"
+     ],
+     "per": 3,
+     "al": "c"
+    },
+    "min": 6
+   },
+   {
+    "label": "Serif hero",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "alt",
+      1
+     ],
+     [
+      "x1",
+      "*"
+     ]
+    ],
+    "min": 3,
+    "layout": {
+     "overlap": 0.05
+    }
+   },
+   {
+    "label": "Script closer",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "x1",
+      1,
+      "r"
+     ]
+    ],
+    "min": 2
+   }
+  ]
+ },
+ {
+  "schema": "capkit-style/1",
+  "name": "Friends Cutout",
+  "description": "Paper-cut letters in every colour, first word on a black label.",
+  "preview": {
+   "text": "lets be friends hr watching",
+   "keyWords": [
+    2
+   ]
+  },
+  "roles": {
+   "base": {
+    "font": "EricaOne-Regular",
+    "fallback": "Impact",
+    "size": 6.4,
+    "color": "#FFFFFF",
+    "case": "upper",
+    "tracking": 10
+   },
+   "key": {
+    "font": "EricaOne-Regular",
+    "fallback": "Impact",
+    "size": 12.5,
+    "color": "#FFB020",
+    "case": "upper",
+    "tracking": 0,
+    "rot": -2,
+    "shadow": {
+     "color": "#000000",
+     "opacity": 35,
+     "dist": 0.05,
+     "blur": 0.1
+    },
+    "glow": {
+     "color": "#FFB020",
+     "intensity": 45,
+     "radius": 0.22
+    },
+    "gradient": {
+     "on": false,
+     "colors": [
+      "#FFB020",
+      "#FF6A00"
+     ]
+    }
+   },
+   "alt": {
+    "font": "EricaOne-Regular",
+    "fallback": "Impact",
+    "size": 12.5,
+    "color": "#2E63E0",
+    "case": "upper",
+    "tracking": 0,
+    "rot": 2,
+    "glow": {
+     "color": "#2E63E0",
+     "intensity": 45,
+     "radius": 0.22
+    },
+    "gradient": {
+     "on": false,
+     "colors": [
+      "#2E63E0",
+      "#6A9BFF"
+     ]
+    }
+   },
+   "x1": {
+    "font": "EricaOne-Regular",
+    "fallback": "Impact",
+    "size": 12.5,
+    "color": "#FF86C8",
+    "case": "upper",
+    "tracking": 0,
+    "rot": -3,
+    "glow": {
+     "color": "#FF86C8",
+     "intensity": 45,
+     "radius": 0.22
+    },
+    "gradient": {
+     "on": false,
+     "colors": [
+      "#FF86C8",
+      "#FF4FA8"
+     ]
+    }
+   },
+   "x2": {
+    "font": "EricaOne-Regular",
+    "fallback": "Impact",
+    "size": 12.5,
+    "color": "#1FA36B",
+    "case": "upper",
+    "tracking": 0,
+    "rot": 3,
+    "glow": {
+     "color": "#1FA36B",
+     "intensity": 45,
+     "radius": 0.22
+    },
+    "gradient": {
+     "on": false,
+     "colors": [
+      "#1FA36B",
+      "#0E7A4E"
+     ]
+    }
+   }
+  },
+  "roleLabels": {
+   "base": "Black label",
+   "key": "Orange",
+   "alt": "Blue",
+   "x1": "Pink",
+   "x2": "Green"
+  },
+  "cycle": [
+   "base",
+   "x1",
+   "key",
+   "x2",
+   "alt"
+  ],
+  "keys": {
+   "count": 0
+  },
+  "layout": {
+   "arrange": "stack",
+   "width": 0.88,
+   "lineGap": 0.06,
+   "overlap": 0.1
+  },
+  "shapes": [
+   {
+    "id": "label",
+    "type": "rect",
+    "target": "base",
+    "color": "#0D0D0D",
+    "padX": 0.35,
+    "padY": 0.28,
+    "rot": -2
+   }
+  ],
+  "anim": {
+   "in": {
+    "type": "pop"
+   },
+   "out": {
+    "type": "fade",
+    "dur": 0.1
+   }
+  },
+  "grouping": {
+   "words": 4
+  },
+  "options": [
+   {
+    "id": "label",
+    "label": "Black label",
+    "default": true,
+    "off": [
+     "shape:label"
+    ]
+   },
+   {
+    "id": "glow",
+    "label": "Glow",
+    "default": false,
+    "off": [
+     "fx:key.glow",
+     "fx:x1.glow",
+     "fx:x2.glow",
+     "fx:alt.glow"
+    ]
+   },
+   {
+    "id": "gradient",
+    "label": "Gradient",
+    "default": false,
+    "off": [],
+    "on": [
+     "fx:key.gradient",
+     "fx:x1.gradient",
+     "fx:x2.gradient",
+     "fx:alt.gradient"
+    ]
+   }
+  ],
+  "stacks": [
+   {
+    "label": "Tilted stack",
+    "cycle": {
+     "roles": [
+      "base",
+      "x1",
+      "key",
+      "x2",
+      "alt"
+     ],
+     "per": 1,
+     "al": "c"
+    },
+    "min": 2,
+    "max": 7,
+    "altRot": [
+     -3,
+     3
+    ]
+   },
+   {
+    "label": "Zig-zag tilt",
+    "cycle": {
+     "roles": [
+      "base",
+      "x1",
+      "key",
+      "x2",
+      "alt"
+     ],
+     "per": 1,
+     "al": "alt"
+    },
+    "min": 3,
+    "max": 7,
+    "altRot": [
+     -4,
+     4
+    ]
+   },
+   {
+    "label": "Pairs",
+    "cycle": {
+     "roles": [
+      "base",
+      "x1",
+      "key",
+      "x2",
+      "alt"
+     ],
+     "per": 2,
+     "al": "c"
+    },
+    "min": 4,
+    "max": 7,
+    "altRot": [
+     -2,
+     2
+    ]
+   },
+   {
+    "label": "One line",
+    "cycle": {
+     "roles": [
+      "base",
+      "x1",
+      "key",
+      "x2",
+      "alt"
+     ],
+     "per": 1,
+     "al": "c"
+    },
+    "min": 2,
+    "max": 7,
+    "arrange": "row",
+    "wrap": "n"
+   },
+   {
+    "label": "Label · big · big",
+    "lines": [
+     [
+      "base",
+      1
+     ],
+     [
+      "key",
+      "*"
+     ],
+     [
+      "x2",
+      "*"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Label over word",
+    "lines": [
+     [
+      "base",
+      1
+     ],
+     [
+      "x1",
+      "*"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Word · label",
+    "lines": [
+     [
+      "x1",
+      "*"
+     ],
+     [
+      "base",
+      1
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Stair-step tilt (left)",
+    "cycle": {
+     "roles": [
+      "base",
+      "x1",
+      "key",
+      "x2",
+      "alt"
+     ],
+     "per": 1,
+     "al": "l"
+    },
+    "min": 3,
+    "max": 7,
+    "altRot": [
+     -3,
+     3
+    ]
+   },
+   {
+    "label": "Stair-step tilt (right)",
+    "cycle": {
+     "roles": [
+      "base",
+      "x1",
+      "key",
+      "x2",
+      "alt"
+     ],
+     "per": 1,
+     "al": "r"
+    },
+    "min": 3,
+    "max": 7,
+    "altRot": [
+     3,
+     -3
+    ]
+   },
+   {
+    "label": "Three a line",
+    "cycle": {
+     "roles": [
+      "base",
+      "x1",
+      "key",
+      "x2",
+      "alt"
+     ],
+     "per": 3,
+     "al": "c"
+    },
+    "min": 6,
+    "max": 7,
+    "altRot": [
+     -2,
+     2
+    ]
+   },
+   {
+    "label": "Big colour · label",
+    "lines": [
+     [
+      "key",
+      "*"
+     ],
+     [
+      "base",
+      1
+     ]
+    ],
+    "min": 2,
+    "altRot": [
+     -3
+    ]
+   },
+   {
+    "label": "Label · two colours",
+    "lines": [
+     [
+      "base",
+      1
+     ],
+     [
+      "x1",
+      1
+     ],
+     [
+      "x2",
+      "*"
+     ]
+    ],
+    "min": 3,
+    "altRot": [
+     -3,
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "schema": "capkit-style/1",
+  "name": "We Are Open",
+  "description": "Big soft purple lines with the key word on a tilted hanging sign.",
+  "preview": {
+   "text": "we are open for business",
+   "keyWords": [
+    2
+   ]
+  },
+  "roles": {
+   "base": {
+    "font": "BricolageGrotesque-Bold",
+    "fallback": "Arial-BoldMT",
+    "size": 10,
+    "color": "#EBDDFF",
+    "case": "lower",
+    "tracking": -40,
+    "gradient": [
+     "#FFFFFF",
+     "#B98CFF"
+    ],
+    "shadow": {
+     "color": "#2A0A55",
+     "opacity": 55,
+     "dist": 0.05,
+     "blur": 0.25
+    },
+    "glow": {
+     "color": "#B98CFF",
+     "intensity": 60,
+     "radius": 0.35
+    }
+   },
+   "key": {
+    "font": "YoungSerif-Regular",
+    "fallback": "Georgia",
+    "size": 6.5,
+    "color": "#5B1BB0",
+    "case": "upper",
+    "tracking": 20,
+    "rot": 4
+   }
+  },
+  "roleLabels": {
+   "base": "Big words",
+   "key": "Sign"
+  },
+  "keys": {
+   "count": 1
+  },
+  "layout": {
+   "arrange": "stack",
+   "width": 0.88,
+   "lineGap": 0.08,
+   "overlap": 0.1
+  },
+  "shapes": [
+   {
+    "id": "sign",
+    "type": "rect",
+    "target": "key",
+    "color": "#EBDDFF",
+    "padX": 0.35,
+    "padY": 0.3,
+    "round": 0.12,
+    "rot": 4
+   }
+  ],
+  "anim": {
+   "in": {
+    "type": "drop"
+   },
+   "out": {
+    "type": "fade",
+    "dur": 0.1
+   }
+  },
+  "grouping": {
+   "words": 4
+  },
+  "options": [
+   {
+    "id": "glow",
+    "label": "Glow",
+    "default": false,
+    "off": [
+     "fx:base.glow"
+    ]
+   }
+  ],
+  "stacks": [
+   {
+    "label": "Words · sign",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Sign · words",
+    "lines": [
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Words · sign · words",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Sign drifting right",
+    "lines": [
+     [
+      "s",
+      "*",
+      "l"
+     ],
+     [
+      "b",
+      1,
+      "r"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Staggered (flip)",
+    "lines": [
+     [
+      "b",
+      1,
+      "l"
+     ],
+     [
+      "s",
+      "*",
+      "r"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "One line",
+    "lines": [
+     [
+      "s",
+      "*",
+      null
+     ],
+     [
+      "b",
+      1,
+      null
+     ],
+     [
+      "s",
+      "*",
+      null
+     ]
+    ],
+    "arrange": "row",
+    "min": 3
+   },
+   {
+    "label": "Zig-zag",
+    "lines": [
+     [
+      "s",
+      "*",
+      "l"
+     ],
+     [
+      "b",
+      1,
+      "r"
+     ],
+     [
+      "s",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Sign only",
+    "lines": [
+     [
+      "b",
+      "*",
+      null
+     ]
+    ],
+    "min": 1
+   },
+   {
+    "label": "Left-aligned",
+    "lines": [
+     [
+      "base",
+      "*",
+      "l"
+     ],
+     [
+      "key",
+      1,
+      "l"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Right-aligned",
+    "lines": [
+     [
+      "base",
+      "*",
+      "r"
+     ],
+     [
+      "key",
+      1,
+      "r"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Big pair · small",
+    "lines": [
+     [
+      "key",
+      2
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Big · two small lines",
+    "lines": [
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      1
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Three tiers",
+    "lines": [
+     [
+      "base",
+      1,
+      "l"
+     ],
+     [
+      "m",
+      1
+     ],
+     [
+      "key",
+      1,
+      "r"
+     ]
+    ],
+    "min": 3
+   },
+   {
+    "label": "Small · big · small · big",
+    "lines": [
+     [
+      "base",
+      1
+     ],
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      1
+     ],
+     [
+      "key",
+      "*"
+     ]
+    ],
+    "min": 4
+   },
+   {
+    "label": "Right hero, left tail",
+    "lines": [
+     [
+      "key",
+      1,
+      "r"
+     ],
+     [
+      "base",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Hero inline",
+    "lines": [],
+    "min": 3,
+    "arrange": "split",
+    "hero": "mid",
+    "lead": "inline",
+    "tail": "inline"
+   },
+   {
+    "label": "Hero, lead left · tail below",
+    "lines": [],
+    "min": 3,
+    "arrange": "split",
+    "hero": "mid",
+    "lead": "above-left",
+    "tail": "below"
+   },
+   {
+    "label": "Two rows, key row 2",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "key",
+      "*"
+     ]
+    ],
+    "min": 4,
+    "layout": {
+     "overlap": 0.02
+    }
+   },
+   {
+    "label": "Staircase down",
+    "lines": [
+     [
+      "base",
+      1,
+      "l"
+     ],
+     [
+      "m",
+      1,
+      "l"
+     ],
+     [
+      "key",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 3
+   }
+  ]
+ },
+ {
+  "schema": "capkit-style/1",
+  "name": "Sticker Stack",
+  "description": "Overlapping multi-colour sticker letters with a white edge, one tag word.",
+  "preview": {
+   "text": "comm space volume three",
+   "keyWords": [
+    3
+   ]
+  },
+  "roles": {
+   "base": {
+    "font": "EricaOne-Regular",
+    "fallback": "Impact",
+    "size": 11,
+    "color": "#FF3B55",
+    "case": "upper",
+    "tracking": -30,
+    "stroke": {
+     "w": 0.14,
+     "color": "#FFFFFF",
+     "on": true
+    },
+    "shadow": {
+     "color": "#000000",
+     "opacity": 40,
+     "dist": 0.05,
+     "blur": 0.12
+    },
+    "glow": {
+     "color": "#FF3B55",
+     "intensity": 40,
+     "radius": 0.2
+    },
+    "gradient": {
+     "on": false,
+     "colors": [
+      "#FF3B55",
+      "#FF9A3C"
+     ]
+    }
+   },
+   "key": {
+    "font": "BricolageGrotesque-Bold",
+    "fallback": "Arial-BoldMT",
+    "size": 6,
+    "color": "#111111",
+    "case": "lower",
+    "tracking": -10
+   },
+   "x1": {
+    "font": "EricaOne-Regular",
+    "fallback": "Impact",
+    "size": 11,
+    "color": "#FFD93B",
+    "case": "upper",
+    "tracking": -30,
+    "stroke": {
+     "w": 0.14,
+     "color": "#FFFFFF",
+     "on": true
+    },
+    "shadow": {
+     "color": "#000000",
+     "opacity": 40,
+     "dist": 0.05,
+     "blur": 0.12
+    },
+    "glow": {
+     "color": "#FFD93B",
+     "intensity": 40,
+     "radius": 0.2
+    },
+    "gradient": {
+     "on": false,
+     "colors": [
+      "#FFD93B",
+      "#FF8A1F"
+     ]
+    }
+   },
+   "x2": {
+    "font": "EricaOne-Regular",
+    "fallback": "Impact",
+    "size": 11,
+    "color": "#1C2B5A",
+    "case": "upper",
+    "tracking": -30,
+    "stroke": {
+     "w": 0.14,
+     "color": "#FFFFFF",
+     "on": true
+    },
+    "shadow": {
+     "color": "#000000",
+     "opacity": 40,
+     "dist": 0.05,
+     "blur": 0.12
+    },
+    "glow": {
+     "color": "#1C2B5A",
+     "intensity": 40,
+     "radius": 0.2
+    },
+    "gradient": {
+     "on": false,
+     "colors": [
+      "#1C2B5A",
+      "#3B6CE0"
+     ]
+    }
+   }
+  },
+  "roleLabels": {
+   "base": "Red sticker",
+   "key": "Tag",
+   "x1": "Yellow sticker",
+   "x2": "Navy sticker"
+  },
+  "cycle": [
+   "base",
+   "x1",
+   "x2"
+  ],
+  "keys": {
+   "count": 1
+  },
+  "layout": {
+   "arrange": "stack",
+   "width": 0.86,
+   "lineGap": 0,
+   "overlap": 0.3
+  },
+  "shapes": [
+   {
+    "id": "tag",
+    "type": "rect",
+    "target": "key",
+    "color": "#FFD93B",
+    "padX": 0.35,
+    "padY": 0.25
+   }
+  ],
+  "anim": {
+   "in": {
+    "type": "punch"
+   },
+   "out": {
+    "type": "fade",
+    "dur": 0.08
+   }
+  },
+  "grouping": {
+   "words": 4
+  },
+  "options": [
+   {
+    "id": "glow",
+    "label": "Glow",
+    "default": false,
+    "off": [
+     "fx:base.glow",
+     "fx:x1.glow",
+     "fx:x2.glow"
+    ]
+   },
+   {
+    "id": "gradient",
+    "label": "Gradient",
+    "default": false,
+    "off": [],
+    "on": [
+     "fx:base.gradient",
+     "fx:x1.gradient",
+     "fx:x2.gradient"
+    ]
+   }
+  ],
+  "stacks": [
+   {
+    "label": "Sticker stack",
+    "cycle": {
+     "roles": [
+      "base",
+      "x1",
+      "x2"
+     ],
+     "per": 1,
+     "al": "c"
+    },
+    "min": 2,
+    "max": 7,
+    "layout": {
+     "overlap": 0.3
+    }
+   },
+   {
+    "label": "Zig-zag stickers",
+    "cycle": {
+     "roles": [
+      "base",
+      "x1",
+      "x2"
+     ],
+     "per": 1,
+     "al": "alt"
+    },
+    "min": 3,
+    "max": 7,
+    "layout": {
+     "overlap": 0.25
+    }
+   },
+   {
+    "label": "Pairs of stickers",
+    "cycle": {
+     "roles": [
+      "base",
+      "x1",
+      "x2"
+     ],
+     "per": 2,
+     "al": "c"
+    },
+    "min": 4
+   },
+   {
+    "label": "One line",
+    "cycle": {
+     "roles": [
+      "base",
+      "x1",
+      "x2"
+     ],
+     "per": 1,
+     "al": "c"
+    },
+    "min": 2,
+    "max": 7,
+    "arrange": "row",
+    "wrap": "n"
+   },
+   {
+    "label": "Stickers · tag",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "key",
+      1
+     ]
+    ],
+    "min": 2,
+    "max": 7,
+    "layout": {
+     "overlap": 0.3
+    }
+   },
+   {
+    "label": "Tag · stickers",
+    "lines": [
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Stickers · tag right",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "key",
+      1,
+      "r"
+     ]
+    ],
+    "min": 2
+   },
+   {
+    "label": "Stickers stair-step (left)",
+    "cycle": {
+     "roles": [
+      "base",
+      "x1",
+      "x2"
+     ],
+     "per": 1,
+     "al": "l"
+    },
+    "min": 3,
+    "max": 7,
+    "layout": {
+     "overlap": 0.25
+    }
+   },
+   {
+    "label": "Stickers stair-step (right)",
+    "cycle": {
+     "roles": [
+      "base",
+      "x1",
+      "x2"
+     ],
+     "per": 1,
+     "al": "r"
+    },
+    "min": 3,
+    "max": 7,
+    "layout": {
+     "overlap": 0.25
+    }
+   },
+   {
+    "label": "Three a line",
+    "cycle": {
+     "roles": [
+      "base",
+      "x1",
+      "x2"
+     ],
+     "per": 3,
+     "al": "c"
+    },
+    "min": 6,
+    "max": 7
+   },
+   {
+    "label": "Big sticker · tag",
+    "lines": [
+     [
+      "base",
+      1
+     ],
+     [
+      "key",
+      1,
+      "r"
+     ]
+    ],
+    "min": 2,
+    "layout": {
+     "overlap": 0.3
+    }
+   },
+   {
+    "label": "Tag · two stickers",
+    "lines": [
+     [
+      "key",
+      1,
+      "l"
+     ],
+     [
+      "x1",
+      1
+     ],
+     [
+      "x2",
+      "*"
+     ]
+    ],
+    "min": 3
+   }
+  ]
+ },
+ {
+  "schema": "capkit-style/1",
+  "name": "Vox Highlight",
+  "description": "Serif words on a white card, the spoken key word lit by a yellow highlighter bar (news-explainer look).",
+  "preview": {
+   "text": "stories about contractors never showed",
+   "keyWords": [
+    2
+   ]
+  },
+  "roles": {
+   "base": {
+    "font": "Gloock-Regular",
+    "fallback": "Georgia",
+    "size": 6,
+    "color": "#111111",
+    "fontBn": "TiroBangla-Regular",
+    "tracking": -5
+   },
+   "key": {
+    "font": "Gloock-Regular",
+    "fallback": "Georgia",
+    "size": 6,
+    "color": "#111111",
+    "fontBn": "TiroBangla-Regular",
+    "tracking": -5
+   }
+  },
+  "roleLabels": {
+   "base": "Normal",
+   "key": "Highlighted"
+  },
+  "keys": {
+   "count": 1
+  },
+  "layout": {
+   "arrange": "row",
+   "width": 0.84,
+   "wrap": 4,
+   "gap": 0.34,
+   "lineGap": 0.14
+  },
+  "shapes": [
+   {
+    "id": "card",
+    "type": "rect",
+    "target": "all",
+    "color": "#FFFFFF",
+    "padX": 0.4,
+    "padY": 0.28,
+    "round": 0.05,
+    "behind": true
+   },
+   {
+    "id": "marker",
+    "type": "rect",
+    "target": "key",
+    "color": "#FFE600",
+    "padX": 0.16,
+    "padY": 0.1,
+    "round": 0.04,
+    "behind": true
+   }
+  ],
+  "anim": {
+   "in": {
+    "type": "fade",
+    "dur": 0.08
+   },
+   "out": {
+    "type": "cut"
+   },
+   "by": "word"
+  },
+  "grouping": {
+   "words": 4
+  },
+  "options": [
+   {
+    "id": "card",
+    "label": "White card",
+    "default": true,
+    "off": [
+     "shape:card"
+    ]
+   },
+   {
+    "id": "marker",
+    "label": "Highlighter",
+    "default": true,
+    "off": [
+     "shape:marker"
+    ]
+   }
+  ],
+  "bn": {
+   "font": "TiroBangla-Regular",
+   "scale": 1.04
+  },
+  "modes": {
+   "1": {
+    "roles": {
+     "base": {
+      "size": 8
+     },
+     "key": {
+      "size": 8
+     }
+    }
+   },
+   "2": {
+    "roles": {
+     "base": {
+      "size": 6.8
+     },
+     "key": {
+      "size": 6.8
+     }
+    }
+   },
+   "3": {
+    "roles": {
+     "base": {
+      "size": 6
+     },
+     "key": {
+      "size": 6
+     }
+    }
+   },
+   "6": {
+    "layout": {
+     "wrap": 3
+    },
+    "roles": {
+     "base": {
+      "size": 4.8
+     },
+     "key": {
+      "size": 4.8
+     }
+    }
+   },
+   "7": {
+    "layout": {
+     "wrap": 4
+    },
+    "roles": {
+     "base": {
+      "size": 4.4
+     },
+     "key": {
+      "size": 4.4
+     }
+    }
+   }
+  },
+  "stacks": [
+   {
+    "label": "One line",
+    "lines": [
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 2,
+    "max": 5,
+    "arrange": "row",
+    "wrap": 12
+   },
+   {
+    "label": "Two lines",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3,
+    "arrange": "row",
+    "wrap": "half"
+   },
+   {
+    "label": "Lead-in over key",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "key",
+      1
+     ]
+    ],
+    "min": 2,
+    "arrange": "stack"
+   },
+   {
+    "label": "Key over tail",
+    "lines": [
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 2,
+    "arrange": "stack"
+   },
+   {
+    "label": "Left-aligned lines",
+    "lines": [
+     [
+      "base",
+      "*",
+      "l"
+     ],
+     [
+      "base",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 3,
+    "arrange": "stack"
+   }
+  ]
+ },
+ {
+  "schema": "capkit-style/1",
+  "name": "Label Green",
+  "description": "White words on black label boxes; the key phrase sits on a tilted neon-green label.",
+  "preview": {
+   "text": "stories about contractors who ran",
+   "keyWords": [
+    2
+   ]
+  },
+  "roles": {
+   "base": {
+    "font": "Montserrat-Bold",
+    "fallback": "Arial-BoldMT",
+    "size": 5.2,
+    "color": "#FFFFFF",
+    "fontBn": "HindSiliguri-Bold",
+    "tracking": -10
+   },
+   "key": {
+    "font": "Montserrat-ExtraBold",
+    "fallback": "Arial-BoldMT",
+    "size": 5.4,
+    "color": "#0A0A0A",
+    "fontBn": "HindSiliguri-Bold",
+    "tracking": -10
+   }
+  },
+  "roleLabels": {
+   "base": "Label text",
+   "key": "Green label"
+  },
+  "keys": {
+   "count": 2,
+   "pair": "joined"
+  },
+  "layout": {
+   "arrange": "stack",
+   "width": 0.84,
+   "align": "center",
+   "lineGap": 0.9,
+   "overlap": 0
+  },
+  "shapes": [
+   {
+    "id": "black",
+    "type": "rect",
+    "target": "base",
+    "color": "#0B0B0B",
+    "padX": 0.36,
+    "padY": 0.17,
+    "round": 0.22,
+    "behind": true,
+    "perLine": true
+   },
+   {
+    "id": "green",
+    "type": "rect",
+    "target": "key",
+    "color": "#22FF00",
+    "padX": 0.36,
+    "padY": 0.17,
+    "round": 0.22,
+    "rot": -2,
+    "behind": true,
+    "perLine": true
+   }
+  ],
+  "anim": {
+   "in": {
+    "type": "pop",
+    "dur": 0.12
+   },
+   "out": {
+    "type": "fade",
+    "dur": 0.08
+   },
+   "by": "word"
+  },
+  "grouping": {
+   "words": 4
+  },
+  "options": [
+   {
+    "id": "black",
+    "label": "Black labels",
+    "default": true,
+    "off": [
+     "shape:black"
+    ]
+   },
+   {
+    "id": "green",
+    "label": "Green label",
+    "default": true,
+    "off": [
+     "shape:green"
+    ]
+   }
+  ],
+  "bn": {
+   "font": "HindSiliguri-Bold",
+   "scale": 1.02
+  },
+  "modes": {
+   "1": {
+    "roles": {
+     "key": {
+      "size": 8
+     }
+    }
+   },
+   "2": {
+    "roles": {
+     "base": {
+      "size": 6.2
+     },
+     "key": {
+      "size": 6.6
+     }
+    }
+   },
+   "3": {
+    "roles": {
+     "base": {
+      "size": 5.6
+     },
+     "key": {
+      "size": 6
+     }
+    }
+   },
+   "6": {
+    "roles": {
+     "base": {
+      "size": 4.6
+     },
+     "key": {
+      "size": 4.8
+     }
+    }
+   },
+   "7": {
+    "roles": {
+     "base": {
+      "size": 4.2
+     },
+     "key": {
+      "size": 4.4
+     }
+    }
+   }
+  },
+  "stacks": [
+   {
+    "label": "Black over green",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "key",
+      "*"
+     ]
+    ],
+    "min": 2,
+    "arrange": "stack"
+   },
+   {
+    "label": "Green over black",
+    "lines": [
+     [
+      "key",
+      "*"
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 2,
+    "arrange": "stack"
+   },
+   {
+    "label": "Black · green · black",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "key",
+      "*"
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3,
+    "arrange": "stack"
+   },
+   {
+    "label": "Staggered labels",
+    "lines": [
+     [
+      "base",
+      "*",
+      "l"
+     ],
+     [
+      "key",
+      "*",
+      "r"
+     ]
+    ],
+    "min": 2,
+    "arrange": "stack"
+   },
+   {
+    "label": "Green only",
+    "lines": [
+     [
+      "key",
+      "*"
+     ]
+    ],
+    "min": 1,
+    "max": 3,
+    "arrange": "stack"
+   }
+  ]
+ },
+ {
+  "schema": "capkit-style/1",
+  "name": "Beast Pop",
+  "description": "Loud comic caps with a thick black outline; the key word pops in red (switch it to green or purple per word).",
+  "preview": {
+   "text": "premium prices did horrible work",
+   "keyWords": [
+    1
+   ]
+  },
+  "roles": {
+   "base": {
+    "font": "Bangers-Regular",
+    "fallback": "Impact",
+    "size": 7.2,
+    "color": "#FFFFFF",
+    "fontBn": "Atma-Bold",
+    "case": "upper",
+    "tracking": 10,
+    "stroke": {
+     "w": 0.16,
+     "color": "#000000"
+    },
+    "shadow": {
+     "color": "#000000",
+     "opacity": 70,
+     "dist": 0.07,
+     "blur": 0.08
+    }
+   },
+   "key": {
+    "font": "Bangers-Regular",
+    "fallback": "Impact",
+    "size": 7.8,
+    "color": "#FF1744",
+    "fontBn": "Atma-Bold",
+    "case": "upper",
+    "tracking": 10,
+    "stroke": {
+     "w": 0.16,
+     "color": "#000000"
+    },
+    "shadow": {
+     "color": "#000000",
+     "opacity": 70,
+     "dist": 0.07,
+     "blur": 0.08
+    }
+   },
+   "alt": {
+    "font": "Bangers-Regular",
+    "fallback": "Impact",
+    "size": 7.8,
+    "color": "#00E676",
+    "fontBn": "Atma-Bold",
+    "case": "upper",
+    "tracking": 10,
+    "stroke": {
+     "w": 0.16,
+     "color": "#000000"
+    },
+    "shadow": {
+     "color": "#000000",
+     "opacity": 70,
+     "dist": 0.07,
+     "blur": 0.08
+    }
+   },
+   "x1": {
+    "font": "Bangers-Regular",
+    "fallback": "Impact",
+    "size": 7.8,
+    "color": "#7C4DFF",
+    "fontBn": "Atma-Bold",
+    "case": "upper",
+    "tracking": 10,
+    "stroke": {
+     "w": 0.16,
+     "color": "#000000"
+    },
+    "shadow": {
+     "color": "#000000",
+     "opacity": 70,
+     "dist": 0.07,
+     "blur": 0.08
+    }
+   }
+  },
+  "roleLabels": {
+   "base": "White",
+   "key": "Red",
+   "alt": "Green",
+   "x1": "Purple"
+  },
+  "keys": {
+   "count": 1
+  },
+  "layout": {
+   "arrange": "row",
+   "width": 0.9,
+   "wrap": 3,
+   "gap": 0.2,
+   "lineGap": 0.02
+  },
+  "anim": {
+   "in": {
+    "type": "pop",
+    "dur": 0.16,
+    "ease": "back"
+   },
+   "out": {
+    "type": "fade",
+    "dur": 0.08
+   },
+   "by": "word"
+  },
+  "grouping": {
+   "words": 3
+  },
+  "options": [
+   {
+    "id": "outline",
+    "label": "Outline",
+    "default": true,
+    "off": [
+     "fx:base.stroke",
+     "fx:key.stroke",
+     "fx:alt.stroke",
+     "fx:x1.stroke"
+    ]
+   }
+  ],
+  "bn": {
+   "font": "Atma-Bold",
+   "scale": 1
+  },
+  "modes": {
+   "1": {
+    "roles": {
+     "base": {
+      "size": 11
+     },
+     "key": {
+      "size": 11.5
+     }
+    }
+   },
+   "2": {
+    "roles": {
+     "base": {
+      "size": 9
+     },
+     "key": {
+      "size": 9.6
+     }
+    }
+   },
+   "3": {
+    "roles": {
+     "base": {
+      "size": 7.6
+     },
+     "key": {
+      "size": 8.2
+     }
+    }
+   },
+   "5": {
+    "layout": {
+     "wrap": 3
+    },
+    "roles": {
+     "base": {
+      "size": 6.2
+     },
+     "key": {
+      "size": 6.8
+     }
+    }
+   },
+   "7": {
+    "layout": {
+     "wrap": 4
+    },
+    "roles": {
+     "base": {
+      "size": 5.2
+     },
+     "key": {
+      "size": 5.6
+     }
+    }
+   }
+  },
+  "stacks": [
+   {
+    "label": "One line",
+    "lines": [
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 1,
+    "max": 4,
+    "arrange": "row",
+    "wrap": 12
+   },
+   {
+    "label": "Two lines",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3,
+    "arrange": "row",
+    "wrap": "half"
+   },
+   {
+    "label": "Small over BIG",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "key",
+      1
+     ]
+    ],
+    "min": 2,
+    "arrange": "stack"
+   },
+   {
+    "label": "BIG over small",
+    "lines": [
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 2,
+    "arrange": "stack"
+   },
+   {
+    "label": "Rainbow words",
+    "cycle": {
+     "roles": [
+      "base",
+      "key",
+      "alt",
+      "x1"
+     ],
+     "per": 1,
+     "al": "c"
+    },
+    "min": 2
+   }
+  ]
+ },
+ {
+  "schema": "capkit-style/1",
+  "name": "Slow Fade",
+  "description": "Calm clean sans; every word drifts in slowly. The key word is a bold sky blue.",
+  "preview": {
+   "text": "did horrible work but charged premium",
+   "keyWords": [
+    1
+   ]
+  },
+  "roles": {
+   "base": {
+    "font": "Montserrat-SemiBold",
+    "fallback": "Arial-BoldMT",
+    "size": 5,
+    "color": "#FFFFFF",
+    "fontBn": "HindSiliguri-SemiBold",
+    "tracking": -5,
+    "shadow": {
+     "color": "#000000",
+     "opacity": 55,
+     "dist": 0.05,
+     "blur": 0.25
+    }
+   },
+   "key": {
+    "font": "Montserrat-ExtraBold",
+    "fallback": "Arial-BoldMT",
+    "size": 5.6,
+    "color": "#2D9CFF",
+    "fontBn": "HindSiliguri-Bold",
+    "tracking": -5,
+    "shadow": {
+     "color": "#000000",
+     "opacity": 55,
+     "dist": 0.05,
+     "blur": 0.25
+    }
+   }
+  },
+  "roleLabels": {
+   "base": "Normal",
+   "key": "Blue word"
+  },
+  "keys": {
+   "count": 1
+  },
+  "layout": {
+   "arrange": "row",
+   "width": 0.8,
+   "wrap": 5,
+   "gap": 0.2,
+   "lineGap": 0.14
+  },
+  "anim": {
+   "in": {
+    "type": "fade",
+    "dur": 0.45,
+    "ease": "inout"
+   },
+   "out": {
+    "type": "fade",
+    "dur": 0.3
+   },
+   "by": "word"
+  },
+  "grouping": {
+   "words": 5
+  },
+  "options": [
+   {
+    "id": "shadow",
+    "label": "Soft shadow",
+    "default": true,
+    "off": [
+     "fx:base.shadow",
+     "fx:key.shadow"
+    ]
+   }
+  ],
+  "bn": {
+   "font": "HindSiliguri-SemiBold",
+   "scale": 1.02
+  },
+  "modes": {
+   "1": {
+    "roles": {
+     "base": {
+      "size": 8
+     },
+     "key": {
+      "size": 8.6
+     }
+    }
+   },
+   "2": {
+    "roles": {
+     "base": {
+      "size": 6.4
+     },
+     "key": {
+      "size": 7
+     }
+    }
+   },
+   "3": {
+    "roles": {
+     "base": {
+      "size": 5.6
+     },
+     "key": {
+      "size": 6.2
+     }
+    }
+   },
+   "6": {
+    "layout": {
+     "wrap": 3
+    }
+   },
+   "7": {
+    "layout": {
+     "wrap": 4
+    },
+    "roles": {
+     "base": {
+      "size": 4.4
+     },
+     "key": {
+      "size": 4.8
+     }
+    }
+   }
+  },
+  "stacks": [
+   {
+    "label": "One line",
+    "lines": [
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 1,
+    "max": 5,
+    "arrange": "row",
+    "wrap": 12
+   },
+   {
+    "label": "Two lines",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3,
+    "arrange": "row",
+    "wrap": "half"
+   },
+   {
+    "label": "Lead-in · key",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "key",
+      1
+     ]
+    ],
+    "min": 2,
+    "arrange": "stack"
+   },
+   {
+    "label": "Key · tail",
+    "lines": [
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 2,
+    "arrange": "stack"
+   },
+   {
+    "label": "Left · key · right",
+    "lines": [
+     [
+      "base",
+      "*",
+      "l"
+     ],
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      "*",
+      "r"
+     ]
+    ],
+    "min": 3,
+    "arrange": "stack"
+   }
+  ]
+ },
+ {
+  "schema": "capkit-style/1",
+  "name": "Cream Label",
+  "description": "Bold dark words, each line on its own cream strip, key words in coral. Left-aligned like a lower-third.",
+  "preview": {
+   "text": "did horrible work but charged premium prices",
+   "keyWords": [
+    1
+   ]
+  },
+  "roles": {
+   "base": {
+    "font": "Montserrat-Bold",
+    "fallback": "Arial-BoldMT",
+    "size": 5.4,
+    "color": "#111111",
+    "fontBn": "HindSiliguri-Bold",
+    "tracking": -10
+   },
+   "key": {
+    "font": "Montserrat-Bold",
+    "fallback": "Arial-BoldMT",
+    "size": 5.4,
+    "color": "#F4604C",
+    "fontBn": "HindSiliguri-Bold",
+    "tracking": -10
+   }
+  },
+  "roleLabels": {
+   "base": "Normal",
+   "key": "Coral"
+  },
+  "keys": {
+   "count": 2,
+   "pair": "auto"
+  },
+  "layout": {
+   "arrange": "stack",
+   "width": 0.8,
+   "align": "left",
+   "lineGap": 0.9
+  },
+  "shapes": [
+   {
+    "id": "strip",
+    "type": "rect",
+    "target": "all",
+    "color": "#FBEFDD",
+    "padX": 0.3,
+    "padY": 0.17,
+    "round": 0.03,
+    "behind": true,
+    "perLine": true
+   }
+  ],
+  "anim": {
+   "in": {
+    "type": "fade",
+    "dur": 0.1
+   },
+   "out": {
+    "type": "cut"
+   },
+   "by": "word"
+  },
+  "grouping": {
+   "words": 4
+  },
+  "options": [
+   {
+    "id": "strip",
+    "label": "Cream strips",
+    "default": true,
+    "off": [
+     "shape:strip"
+    ]
+   }
+  ],
+  "bn": {
+   "font": "HindSiliguri-Bold",
+   "scale": 1.02
+  },
+  "modes": {
+   "1": {
+    "roles": {
+     "base": {
+      "size": 8
+     },
+     "key": {
+      "size": 8
+     }
+    }
+   },
+   "2": {
+    "roles": {
+     "base": {
+      "size": 6.6
+     },
+     "key": {
+      "size": 6.6
+     }
+    }
+   },
+   "3": {
+    "roles": {
+     "base": {
+      "size": 6
+     },
+     "key": {
+      "size": 6
+     }
+    }
+   },
+   "6": {
+    "roles": {
+     "base": {
+      "size": 4.6
+     },
+     "key": {
+      "size": 4.6
+     }
+    }
+   },
+   "7": {
+    "roles": {
+     "base": {
+      "size": 4.2
+     },
+     "key": {
+      "size": 4.2
+     }
+    }
+   }
+  },
+  "stacks": [
+   {
+    "label": "Two strips",
+    "lines": [
+     [
+      "base",
+      "*",
+      "l"
+     ],
+     [
+      "key",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 2,
+    "arrange": "stack"
+   },
+   {
+    "label": "Key first",
+    "lines": [
+     [
+      "key",
+      "*",
+      "l"
+     ],
+     [
+      "base",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 2,
+    "arrange": "stack"
+   },
+   {
+    "label": "Three strips",
+    "lines": [
+     [
+      "base",
+      "*",
+      "l"
+     ],
+     [
+      "key",
+      "*",
+      "l"
+     ],
+     [
+      "base",
+      "*",
+      "l"
+     ]
+    ],
+    "min": 3,
+    "arrange": "stack"
+   },
+   {
+    "label": "Right-aligned",
+    "lines": [
+     [
+      "base",
+      "*",
+      "r"
+     ],
+     [
+      "key",
+      "*",
+      "r"
+     ]
+    ],
+    "min": 2,
+    "arrange": "stack"
+   },
+   {
+    "label": "Staggered",
+    "lines": [
+     [
+      "base",
+      "*",
+      "l"
+     ],
+     [
+      "key",
+      "*",
+      "r"
+     ]
+    ],
+    "min": 2,
+    "arrange": "stack"
+   }
+  ]
+ },
+ {
+  "schema": "capkit-style/1",
+  "name": "Glow Yellow",
+  "description": "Heavy white lowercase with a glowing electric-yellow key phrase, lines tucked tight together.",
+  "preview": {
+   "text": "hello and welcome to home",
+   "keyWords": [
+    1
+   ]
+  },
+  "roles": {
+   "base": {
+    "font": "Montserrat-ExtraBold",
+    "fallback": "Arial-BoldMT",
+    "size": 5.6,
+    "color": "#FFFFFF",
+    "fontBn": "HindSiliguri-Bold",
+    "case": "lower",
+    "tracking": -20,
+    "shadow": {
+     "color": "#000000",
+     "opacity": 40,
+     "dist": 0.04,
+     "blur": 0.15
+    }
+   },
+   "key": {
+    "font": "Montserrat-ExtraBold",
+    "fallback": "Arial-BoldMT",
+    "size": 6.6,
+    "color": "#F5FF2E",
+    "fontBn": "HindSiliguri-Bold",
+    "case": "lower",
+    "tracking": -20,
+    "glow": {
+     "color": "#F5FF2E",
+     "intensity": 85,
+     "radius": 0.36
+    }
+   }
+  },
+  "roleLabels": {
+   "base": "White",
+   "key": "Yellow glow"
+  },
+  "keys": {
+   "count": 2,
+   "pair": "joined"
+  },
+  "layout": {
+   "arrange": "stack",
+   "width": 0.86,
+   "overlap": 0.1,
+   "lineGap": 0.02
+  },
+  "anim": {
+   "in": {
+    "type": "fade",
+    "dur": 0.25
+   },
+   "out": {
+    "type": "fade",
+    "dur": 0.12
+   },
+   "by": "word"
+  },
+  "grouping": {
+   "words": 4
+  },
+  "options": [
+   {
+    "id": "glow",
+    "label": "Glow",
+    "default": true,
+    "off": [
+     "fx:key.glow"
+    ]
+   }
+  ],
+  "bn": {
+   "font": "HindSiliguri-Bold",
+   "scale": 1.02
+  },
+  "modes": {
+   "1": {
+    "roles": {
+     "key": {
+      "size": 10
+     }
+    }
+   },
+   "2": {
+    "roles": {
+     "base": {
+      "size": 6.4
+     },
+     "key": {
+      "size": 8
+     }
+    }
+   },
+   "3": {
+    "roles": {
+     "base": {
+      "size": 5.8
+     },
+     "key": {
+      "size": 7.2
+     }
+    }
+   },
+   "6": {
+    "roles": {
+     "base": {
+      "size": 4.8
+     },
+     "key": {
+      "size": 5.6
+     }
+    }
+   },
+   "7": {
+    "roles": {
+     "base": {
+      "size": 4.4
+     },
+     "key": {
+      "size": 5.2
+     }
+    }
+   }
+  },
+  "stacks": [
+   {
+    "label": "White · yellow",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "key",
+      "*"
+     ]
+    ],
+    "min": 2,
+    "arrange": "stack"
+   },
+   {
+    "label": "Yellow · white",
+    "lines": [
+     [
+      "key",
+      "*"
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 2,
+    "arrange": "stack"
+   },
+   {
+    "label": "White · yellow · white",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "key",
+      "*"
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3,
+    "arrange": "stack"
+   },
+   {
+    "label": "Staggered",
+    "lines": [
+     [
+      "base",
+      "*",
+      "l"
+     ],
+     [
+      "key",
+      "*",
+      "r"
+     ]
+    ],
+    "min": 2,
+    "arrange": "stack"
+   },
+   {
+    "label": "One line",
+    "lines": [
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 1,
+    "max": 4,
+    "arrange": "row",
+    "wrap": 12
+   }
+  ]
+ },
+ {
+  "schema": "capkit-style/1",
+  "name": "Red Overlap",
+  "description": "Tight neo-grotesk: small white lead-in words with a bigger red glowing key word overlapping them.",
+  "preview": {
+   "text": "the job of knives traditionally",
+   "keyWords": [
+    3
+   ]
+  },
+  "roles": {
+   "base": {
+    "font": "Inter-Black",
+    "fallback": "Arial-BoldMT",
+    "size": 5,
+    "color": "#FFFFFF",
+    "fontBn": "HindSiliguri-Bold",
+    "tracking": -40
+   },
+   "key": {
+    "font": "Inter-Black",
+    "fallback": "Arial-BoldMT",
+    "size": 7.4,
+    "color": "#FF1A1A",
+    "fontBn": "HindSiliguri-Bold",
+    "tracking": -50,
+    "glow": {
+     "color": "#FF1A1A",
+     "intensity": 70,
+     "radius": 0.3
+    }
+   }
+  },
+  "roleLabels": {
+   "base": "White",
+   "key": "Red"
+  },
+  "keys": {
+   "count": 2,
+   "pair": "joined"
+  },
+  "layout": {
+   "arrange": "stack",
+   "width": 0.86,
+   "overlap": 0.16,
+   "lineGap": -0.02
+  },
+  "anim": {
+   "in": {
+    "type": "fade",
+    "dur": 0.18
+   },
+   "out": {
+    "type": "fade",
+    "dur": 0.1
+   },
+   "by": "word"
+  },
+  "grouping": {
+   "words": 4
+  },
+  "options": [
+   {
+    "id": "glow",
+    "label": "Glow",
+    "default": true,
+    "off": [
+     "fx:key.glow"
+    ]
+   }
+  ],
+  "bn": {
+   "font": "HindSiliguri-Bold",
+   "scale": 1.02
+  },
+  "modes": {
+   "1": {
+    "roles": {
+     "key": {
+      "size": 11
+     }
+    }
+   },
+   "2": {
+    "roles": {
+     "base": {
+      "size": 5.6
+     },
+     "key": {
+      "size": 8.6
+     }
+    }
+   },
+   "3": {
+    "roles": {
+     "base": {
+      "size": 5.2
+     },
+     "key": {
+      "size": 8
+     }
+    }
+   },
+   "6": {
+    "roles": {
+     "base": {
+      "size": 4.4
+     },
+     "key": {
+      "size": 6
+     }
+    }
+   },
+   "7": {
+    "roles": {
+     "base": {
+      "size": 4
+     },
+     "key": {
+      "size": 5.4
+     }
+    }
+   }
+  },
+  "stacks": [
+   {
+    "label": "White over red",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "key",
+      "*"
+     ]
+    ],
+    "min": 2,
+    "arrange": "stack",
+    "layout": {
+     "overlap": 0.2
+    }
+   },
+   {
+    "label": "Red over white",
+    "lines": [
+     [
+      "key",
+      "*"
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 2,
+    "arrange": "stack",
+    "layout": {
+     "overlap": 0.2
+    }
+   },
+   {
+    "label": "White · red · white",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "key",
+      "*"
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3,
+    "arrange": "stack",
+    "layout": {
+     "overlap": 0.2
+    }
+   },
+   {
+    "label": "Staggered",
+    "lines": [
+     [
+      "base",
+      "*",
+      "l"
+     ],
+     [
+      "key",
+      "*",
+      "r"
+     ]
+    ],
+    "min": 2,
+    "arrange": "stack"
+   },
+   {
+    "label": "Red only",
+    "lines": [
+     [
+      "key",
+      "*"
+     ]
+    ],
+    "min": 1,
+    "max": 3,
+    "arrange": "stack"
+   }
+  ]
+ },
+ {
+  "schema": "capkit-style/1",
+  "name": "Italic Stack",
+  "description": "Heavy italic sans stacked in lines: small connecting words, one huge green key word.",
+  "preview": {
+   "text": "to improve as a motion designer",
+   "keyWords": [
+    2
+   ]
+  },
+  "roles": {
+   "base": {
+    "font": "Montserrat-ExtraBoldItalic",
+    "fallback": "Arial-BoldMT",
+    "size": 6.2,
+    "color": "#FFFFFF",
+    "fontBn": "HindSiliguri-Bold",
+    "tracking": -30,
+    "shadow": {
+     "color": "#000000",
+     "opacity": 45,
+     "dist": 0.05,
+     "blur": 0.18
+    }
+   },
+   "alt": {
+    "font": "Montserrat-SemiBold",
+    "fallback": "Arial-BoldMT",
+    "size": 3.6,
+    "color": "#FFFFFF",
+    "fontBn": "HindSiliguri-SemiBold",
+    "tracking": 0,
+    "shadow": {
+     "color": "#000000",
+     "opacity": 45,
+     "dist": 0.05,
+     "blur": 0.18
+    }
+   },
+   "key": {
+    "font": "Montserrat-BlackItalic",
+    "fallback": "Arial-BoldMT",
+    "size": 11,
+    "color": "#18C25A",
+    "fontBn": "HindSiliguri-Bold",
+    "tracking": -40,
+    "shadow": {
+     "color": "#000000",
+     "opacity": 45,
+     "dist": 0.05,
+     "blur": 0.18
+    }
+   }
+  },
+  "roleLabels": {
+   "base": "White italic",
+   "alt": "Small word",
+   "key": "Green BIG"
+  },
+  "keys": {
+   "count": 1
+  },
+  "layout": {
+   "arrange": "stack",
+   "width": 0.86,
+   "overlap": 0.1,
+   "lineGap": 0
+  },
+  "anim": {
+   "in": {
+    "type": "rise",
+    "dur": 0.2
+   },
+   "out": {
+    "type": "fade",
+    "dur": 0.1
+   },
+   "by": "word"
+  },
+  "grouping": {
+   "words": 5
+  },
+  "options": [
+   {
+    "id": "shadow",
+    "label": "Shadow",
+    "default": true,
+    "off": [
+     "fx:base.shadow",
+     "fx:alt.shadow",
+     "fx:key.shadow"
+    ]
+   }
+  ],
+  "bn": {
+   "font": "HindSiliguri-Bold",
+   "scale": 1.02
+  },
+  "modes": {
+   "1": {
+    "roles": {
+     "key": {
+      "size": 15
+     }
+    }
+   },
+   "2": {
+    "roles": {
+     "key": {
+      "size": 12
+     },
+     "base": {
+      "size": 6.2
+     }
+    }
+   },
+   "3": {
+    "roles": {
+     "key": {
+      "size": 11
+     }
+    }
+   },
+   "6": {
+    "roles": {
+     "key": {
+      "size": 8.4
+     },
+     "base": {
+      "size": 5
+     }
+    }
+   },
+   "7": {
+    "roles": {
+     "key": {
+      "size": 7.6
+     },
+     "base": {
+      "size": 4.6
+     },
+     "alt": {
+      "size": 3.2
+     }
+    }
+   }
+  },
+  "stacks": [
+   {
+    "label": "Small · BIG · white",
+    "lines": [
+     [
+      "m",
+      "*"
+     ],
+     [
+      "b",
+      1
+     ],
+     [
+      "s",
+      "*"
+     ]
+    ],
+    "min": 3,
+    "arrange": "stack"
+   },
+   {
+    "label": "Small · BIG",
+    "lines": [
+     [
+      "m",
+      "*"
+     ],
+     [
+      "b",
+      1
+     ]
+    ],
+    "min": 2,
+    "arrange": "stack"
+   },
+   {
+    "label": "BIG · small",
+    "lines": [
+     [
+      "b",
+      1
+     ],
+     [
+      "m",
+      "*"
+     ]
+    ],
+    "min": 2,
+    "arrange": "stack"
+   },
+   {
+    "label": "Small · white · BIG",
+    "lines": [
+     [
+      "m",
+      "*"
+     ],
+     [
+      "s",
+      "*"
+     ],
+     [
+      "b",
+      1
+     ]
+    ],
+    "min": 4,
+    "arrange": "stack"
+   },
+   {
+    "label": "Staircase",
+    "lines": [
+     [
+      "m",
+      "*",
+      "l"
+     ],
+     [
+      "s",
+      "*"
+     ],
+     [
+      "b",
+      1,
+      "r"
+     ]
+    ],
+    "min": 3,
+    "arrange": "stack"
+   }
+  ]
+ },
+ {
+  "schema": "capkit-style/1",
+  "name": "Scribble Red",
+  "description": "A red hand-script first word, clean white words, and a hand-drawn red underline under the key word.",
+  "preview": {
+   "text": "hello and welcome to home",
+   "keyWords": [
+    2
+   ]
+  },
+  "roles": {
+   "base": {
+    "font": "Outfit-Bold",
+    "fallback": "Arial-BoldMT",
+    "size": 5.4,
+    "color": "#FFFFFF",
+    "fontBn": "HindSiliguri-Bold",
+    "tracking": -5
+   },
+   "key": {
+    "font": "Outfit-Bold",
+    "fallback": "Arial-BoldMT",
+    "size": 5.4,
+    "color": "#FFFFFF",
+    "fontBn": "HindSiliguri-Bold",
+    "tracking": -5
+   },
+   "alt": {
+    "font": "Sacramento-Regular",
+    "fallback": "SnellRoundhand",
+    "size": 8.4,
+    "color": "#E21B1B",
+    "fontBn": "Galada-Regular",
+    "tracking": 0,
+    "dy": 0.04,
+    "rot": -4
+   }
+  },
+  "roleLabels": {
+   "base": "Normal",
+   "key": "Underlined",
+   "alt": "Red script"
+  },
+  "keys": {
+   "count": 1
+  },
+  "wordFx": {
+   "0": {
+    "role": "alt"
+   }
+  },
+  "layout": {
+   "arrange": "row",
+   "width": 0.86,
+   "wrap": 5,
+   "gap": 0.28,
+   "lineGap": 0.3
+  },
+  "shapes": [
+   {
+    "id": "under",
+    "type": "line",
+    "target": "key",
+    "color": "#E21B1B",
+    "w": 0.09,
+    "offset": 0.14,
+    "len": 0.95,
+    "draw": 0.35,
+    "rot": -1
+   }
+  ],
+  "anim": {
+   "in": {
+    "type": "pop",
+    "dur": 0.14
+   },
+   "out": {
+    "type": "fade",
+    "dur": 0.1
+   },
+   "by": "word"
+  },
+  "grouping": {
+   "words": 4
+  },
+  "options": [
+   {
+    "id": "under",
+    "label": "Underline",
+    "default": true,
+    "off": [
+     "shape:under"
+    ]
+   }
+  ],
+  "bn": {
+   "font": "HindSiliguri-Bold",
+   "scale": 1.02
+  },
+  "modes": {
+   "1": {
+    "roles": {
+     "alt": {
+      "size": 12
+     },
+     "key": {
+      "size": 8
+     },
+     "base": {
+      "size": 8
+     }
+    }
+   },
+   "2": {
+    "roles": {
+     "alt": {
+      "size": 10
+     },
+     "base": {
+      "size": 6.4
+     },
+     "key": {
+      "size": 6.4
+     }
+    }
+   },
+   "6": {
+    "layout": {
+     "wrap": 3
+    },
+    "roles": {
+     "base": {
+      "size": 4.6
+     },
+     "key": {
+      "size": 4.6
+     },
+     "alt": {
+      "size": 7
+     }
+    }
+   },
+   "7": {
+    "layout": {
+     "wrap": 4
+    },
+    "roles": {
+     "base": {
+      "size": 4.2
+     },
+     "key": {
+      "size": 4.2
+     },
+     "alt": {
+      "size": 6.4
+     }
+    }
+   }
+  },
+  "stacks": [
+   {
+    "label": "One line",
+    "lines": [
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 1,
+    "max": 4,
+    "arrange": "row",
+    "wrap": 12
+   },
+   {
+    "label": "Two lines",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3,
+    "arrange": "row",
+    "wrap": "half"
+   },
+   {
+    "label": "Lead-in over key",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "key",
+      1
+     ]
+    ],
+    "min": 2,
+    "arrange": "stack"
+   },
+   {
+    "label": "Key over tail",
+    "lines": [
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 2,
+    "arrange": "stack"
+   }
+  ]
+ },
+ {
+  "schema": "capkit-style/1",
+  "name": "Scribble Box",
+  "description": "Hand-written white words; the key word sits on a rough blue paper patch.",
+  "preview": {
+   "text": "welcome to home today",
+   "keyWords": [
+    2
+   ]
+  },
+  "roles": {
+   "base": {
+    "font": "GochiHand-Regular",
+    "fallback": "Georgia-Italic",
+    "size": 6,
+    "color": "#FFFFFF",
+    "fontBn": "Atma-Bold",
+    "tracking": 0
+   },
+   "key": {
+    "font": "GochiHand-Regular",
+    "fallback": "Georgia-Italic",
+    "size": 6.4,
+    "color": "#FFFFFF",
+    "fontBn": "Atma-Bold",
+    "tracking": 0
+   }
+  },
+  "roleLabels": {
+   "base": "Hand-written",
+   "key": "On the patch"
+  },
+  "keys": {
+   "count": 1
+  },
+  "layout": {
+   "arrange": "row",
+   "width": 0.86,
+   "wrap": 4,
+   "gap": 0.52,
+   "lineGap": 0.3
+  },
+  "shapes": [
+   {
+    "id": "patch",
+    "type": "rect",
+    "target": "key",
+    "color": "#00A2FF",
+    "padX": 0.34,
+    "padY": 0.22,
+    "round": 0.08,
+    "rot": -2,
+    "behind": true
+   }
+  ],
+  "anim": {
+   "in": {
+    "type": "type",
+    "dur": 0.3
+   },
+   "out": {
+    "type": "fade",
+    "dur": 0.1
+   },
+   "by": "word"
+  },
+  "grouping": {
+   "words": 4
+  },
+  "options": [
+   {
+    "id": "patch",
+    "label": "Blue patch",
+    "default": true,
+    "off": [
+     "shape:patch"
+    ]
+   }
+  ],
+  "bn": {
+   "font": "Atma-Bold",
+   "scale": 1
+  },
+  "modes": {
+   "1": {
+    "roles": {
+     "base": {
+      "size": 9
+     },
+     "key": {
+      "size": 9
+     }
+    }
+   },
+   "2": {
+    "roles": {
+     "base": {
+      "size": 7.4
+     },
+     "key": {
+      "size": 7.8
+     }
+    }
+   },
+   "3": {
+    "roles": {
+     "base": {
+      "size": 6.6
+     },
+     "key": {
+      "size": 7
+     }
+    }
+   },
+   "6": {
+    "layout": {
+     "wrap": 3
+    },
+    "roles": {
+     "base": {
+      "size": 5
+     },
+     "key": {
+      "size": 5.4
+     }
+    }
+   },
+   "7": {
+    "layout": {
+     "wrap": 4
+    },
+    "roles": {
+     "base": {
+      "size": 4.6
+     },
+     "key": {
+      "size": 5
+     }
+    }
+   }
+  },
+  "stacks": [
+   {
+    "label": "One line",
+    "lines": [
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 1,
+    "max": 4,
+    "arrange": "row",
+    "wrap": 12
+   },
+   {
+    "label": "Two lines",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 3,
+    "arrange": "row",
+    "wrap": "half"
+   },
+   {
+    "label": "Lead-in over key",
+    "lines": [
+     [
+      "base",
+      "*"
+     ],
+     [
+      "key",
+      1
+     ]
+    ],
+    "min": 2,
+    "arrange": "stack"
+   },
+   {
+    "label": "Key over tail",
+    "lines": [
+     [
+      "key",
+      1
+     ],
+     [
+      "base",
+      "*"
+     ]
+    ],
+    "min": 2,
+    "arrange": "stack"
+   }
+  ]
+ }
+]

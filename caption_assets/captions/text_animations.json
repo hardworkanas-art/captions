@@ -1,0 +1,427 @@
+{
+ "easings": {
+  "expo": "return t >= 1 ? 1 : 1 - Math.pow(2, -10 * t);",
+  "quint": "return 1 - Math.pow(1 - t, 5);",
+  "back": "var c = 1.9; return 1 + (c + 1) * Math.pow(t - 1, 3) + c * Math.pow(t - 1, 2);",
+  "spring": "return t >= 1 ? 1 : 1 - Math.exp(-6.5 * t) * Math.cos(9.5 * t);",
+  "elastic": "return t <= 0 ? 0 : t >= 1 ? 1 : Math.pow(2, -10 * t) * Math.sin((t * 10 - 0.75) * 2.0944) + 1;",
+  "bounce": "var n = 7.5625, d = 2.75; if (t < 1 / d) return n * t * t; if (t < 2 / d) { t -= 1.5 / d; return n * t * t + 0.75; } if (t < 2.5 / d) { t -= 2.25 / d; return n * t * t + 0.9375; } t -= 2.625 / d; return n * t * t + 0.984375;",
+  "step": "return t > 0 ? 1 : 0;",
+  "flicker": "if (t <= 0) return 0; if (t >= 1) return 1; seedRandom(i * 31 + Math.floor(time * 24), true); return random() < t ? 1 : 0;",
+  "inCubic": "return t * t * t;",
+  "inQuint": "return t * t * t * t * t;",
+  "inBack": "var c = 1.7; return (c + 1) * t * t * t - c * t * t;"
+ },
+ "animations": [
+  {
+   "id": "fadeUp",
+   "name": "Lift Fade",
+   "desc": "Each letter rises and fades in",
+   "dir": "in",
+   "unit": 2,
+   "frames": 18,
+   "stagger": 12,
+   "order": "start",
+   "parts": [
+    {
+     "pos": [
+      0,
+      0.5
+     ],
+     "op": 0,
+     "ease": "expo"
+    }
+   ]
+  },
+  {
+   "id": "blurIn",
+   "name": "Blur Resolve",
+   "desc": "Letters come out of a soft blur",
+   "dir": "in",
+   "unit": 2,
+   "frames": 20,
+   "stagger": 10,
+   "order": "start",
+   "parts": [
+    {
+     "blur": 0.35,
+     "op": 0,
+     "sc": 120,
+     "ease": "quint"
+    }
+   ]
+  },
+  {
+   "id": "pop",
+   "name": "Pop Scale",
+   "desc": "Letters pop in with a little overshoot",
+   "dir": "in",
+   "unit": 2,
+   "frames": 16,
+   "stagger": 12,
+   "order": "start",
+   "parts": [
+    {
+     "sc": 0,
+     "ease": "back"
+    },
+    {
+     "op": 0,
+     "ease": "expo",
+     "speed": 2.5
+    }
+   ]
+  },
+  {
+   "id": "springUp",
+   "name": "Spring Lift",
+   "desc": "Letters jump up and settle like a spring",
+   "dir": "in",
+   "unit": 2,
+   "frames": 22,
+   "stagger": 10,
+   "order": "start",
+   "parts": [
+    {
+     "pos": [
+      0,
+      0.8
+     ],
+     "ease": "spring"
+    },
+    {
+     "op": 0,
+     "ease": "expo",
+     "speed": 3
+    }
+   ]
+  },
+  {
+   "id": "drop",
+   "name": "Drop Settle",
+   "desc": "Letters fall from above and bounce",
+   "dir": "in",
+   "unit": 2,
+   "frames": 24,
+   "stagger": 15,
+   "order": "start",
+   "parts": [
+    {
+     "pos": [
+      0,
+      -1.1
+     ],
+     "ease": "bounce"
+    },
+    {
+     "op": 0,
+     "ease": "expo",
+     "speed": 4
+    }
+   ]
+  },
+  {
+   "id": "elastic",
+   "name": "Elastic Scale",
+   "desc": "Letters grow with an elastic wobble",
+   "dir": "in",
+   "unit": 2,
+   "frames": 26,
+   "stagger": 10,
+   "order": "start",
+   "parts": [
+    {
+     "sc": 0,
+     "ease": "elastic"
+    },
+    {
+     "op": 0,
+     "ease": "expo",
+     "speed": 4
+    }
+   ]
+  },
+  {
+   "id": "zoomIn",
+   "name": "Zoom Settle",
+   "desc": "Big and blurred letters land in place",
+   "dir": "in",
+   "unit": 2,
+   "frames": 20,
+   "stagger": 8,
+   "order": "start",
+   "parts": [
+    {
+     "sc": 260,
+     "op": 0,
+     "blur": 0.25,
+     "ease": "expo"
+    }
+   ]
+  },
+  {
+   "id": "slideIn",
+   "name": "Slide Right",
+   "desc": "Letters slide in from the right",
+   "dir": "in",
+   "unit": 2,
+   "frames": 18,
+   "stagger": 8,
+   "order": "start",
+   "parts": [
+    {
+     "pos": [
+      0.9,
+      0
+     ],
+     "op": 0,
+     "ease": "expo"
+    }
+   ]
+  },
+  {
+   "id": "swing",
+   "name": "Swing Settle",
+   "desc": "Letters turn into place with a small overshoot",
+   "dir": "in",
+   "unit": 2,
+   "frames": 22,
+   "stagger": 10,
+   "order": "start",
+   "parts": [
+    {
+     "rot": -35,
+     "pos": [
+      0,
+      0.4
+     ],
+     "ease": "back"
+    },
+    {
+     "op": 0,
+     "ease": "expo",
+     "speed": 2.5
+    }
+   ]
+  },
+  {
+   "id": "fallIn",
+   "name": "Tilted Drop",
+   "desc": "Letters fall in slightly tilted",
+   "dir": "in",
+   "unit": 2,
+   "frames": 20,
+   "stagger": 10,
+   "order": "start",
+   "parts": [
+    {
+     "pos": [
+      0,
+      -0.7
+     ],
+     "rot": 12,
+     "op": 0,
+     "ease": "expo"
+    }
+   ]
+  },
+  {
+   "id": "converge",
+   "name": "Center Converge",
+   "desc": "Letters come together from both sides",
+   "dir": "in",
+   "unit": 2,
+   "frames": 22,
+   "stagger": 0,
+   "order": "center",
+   "parts": [
+    {
+     "pos": [
+      0.6,
+      0
+     ],
+     "ease": "expo",
+     "signed": true
+    },
+    {
+     "op": 0,
+     "blur": 0.2,
+     "ease": "expo"
+    }
+   ]
+  },
+  {
+   "id": "typewriter",
+   "name": "Letter Type On",
+   "desc": "Letters appear one by one",
+   "dir": "in",
+   "unit": 2,
+   "frames": 24,
+   "stagger": 100,
+   "order": "start",
+   "parts": [
+    {
+     "op": 0,
+     "ease": "step"
+    }
+   ]
+  },
+  {
+   "id": "flicker",
+   "name": "Random Flicker",
+   "desc": "Letters flicker on in a random order",
+   "dir": "in",
+   "unit": 2,
+   "frames": 20,
+   "stagger": 60,
+   "order": "random",
+   "parts": [
+    {
+     "op": 0,
+     "ease": "flicker"
+    }
+   ]
+  },
+  {
+   "id": "wordRise",
+   "name": "Word Lift",
+   "desc": "Word by word, up out of a light blur",
+   "dir": "in",
+   "unit": 3,
+   "frames": 20,
+   "stagger": 30,
+   "order": "start",
+   "parts": [
+    {
+     "pos": [
+      0,
+      0.6
+     ],
+     "op": 0,
+     "blur": 0.12,
+     "ease": "expo"
+    }
+   ]
+  },
+  {
+   "id": "wordPop",
+   "name": "Word Pop",
+   "desc": "Word by word, with a springy pop",
+   "dir": "in",
+   "unit": 3,
+   "frames": 18,
+   "stagger": 30,
+   "order": "start",
+   "parts": [
+    {
+     "sc": 40,
+     "ease": "back"
+    },
+    {
+     "op": 0,
+     "ease": "expo",
+     "speed": 2.5
+    }
+   ]
+  },
+  {
+   "id": "lineUp",
+   "name": "Line Reveal",
+   "desc": "Each line rises and fades in",
+   "dir": "in",
+   "unit": 4,
+   "frames": 22,
+   "stagger": 45,
+   "order": "start",
+   "parts": [
+    {
+     "pos": [
+      0,
+      0.7
+     ],
+     "op": 0,
+     "ease": "expo"
+    }
+   ]
+  },
+  {
+   "id": "fadeOutUp",
+   "name": "Lift Fade Out",
+   "desc": "Letters rise and fade away",
+   "dir": "out",
+   "unit": 2,
+   "frames": 16,
+   "stagger": 10,
+   "order": "start",
+   "parts": [
+    {
+     "pos": [
+      0,
+      -0.5
+     ],
+     "op": 0,
+     "ease": "inCubic"
+    }
+   ]
+  },
+  {
+   "id": "blurOut",
+   "name": "Blur Dissolve",
+   "desc": "Letters melt into a blur",
+   "dir": "out",
+   "unit": 2,
+   "frames": 18,
+   "stagger": 10,
+   "order": "start",
+   "parts": [
+    {
+     "blur": 0.35,
+     "op": 0,
+     "sc": 120,
+     "ease": "inQuint"
+    }
+   ]
+  },
+  {
+   "id": "popOut",
+   "name": "Pop Scale Out",
+   "desc": "Letters shrink away after a small push",
+   "dir": "out",
+   "unit": 2,
+   "frames": 14,
+   "stagger": 10,
+   "order": "end",
+   "parts": [
+    {
+     "sc": 0,
+     "ease": "inBack"
+    },
+    {
+     "op": 0,
+     "ease": "inQuint"
+    }
+   ]
+  },
+  {
+   "id": "wordOut",
+   "name": "Word Drop Out",
+   "desc": "Word by word, down and away",
+   "dir": "out",
+   "unit": 3,
+   "frames": 16,
+   "stagger": 30,
+   "order": "start",
+   "parts": [
+    {
+     "pos": [
+      0,
+      0.6
+     ],
+     "op": 0,
+     "blur": 0.1,
+     "ease": "inCubic"
+    }
+   ]
+  }
+ ]
+}
